@@ -1,0 +1,43 @@
+.arkhron-climate-weather-card {
+  --Arkhron Climate-accent: #bba47a;
+  background: #211d20;
+  color: #eee6d9;
+  border: 1px solid #73614b;
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 5px 0;
+  box-shadow: 0 3px 8px #0005;
+  font-size: 12px;
+  line-height: 1.4;
+  text-shadow: none;
+  overflow-wrap: anywhere;
+}
+.arkhron-climate-weather-card.arkhron-climate-weather-tier-0 { --Arkhron Climate-accent: #d0bc8e; }
+.arkhron-climate-weather-card.arkhron-climate-weather-tier-1 { --Arkhron Climate-accent: #a7c0cc; }
+.arkhron-climate-weather-card.arkhron-climate-weather-tier-2 { --Arkhron Climate-accent: #e3a087; }
+.arkhron-climate-weather-card.arkhron-climate-weather-tier-3 { --Arkhron Climate-accent: #c3b1e0; }
+.arkhron-climate-weather-card.arkhron-climate-weather-tier-4 { --Arkhron Climate-accent: #d995b0; }
+.arkhron-climate-weather-card .arkhron-climate-weather-header {
+  padding: 11px 12px;
+  background: radial-gradient(ellipse at top left, #594348, #30252b 65%, #211d20);
+  border-bottom: 1px solid var(--Arkhron Climate-accent);
+}
+.arkhron-climate-weather-card .arkhron-climate-weather-brand { font-size: 9px; font-weight: bold; letter-spacing: 1.7px; color: #e4d6b8; text-align: center; }
+.arkhron-climate-weather-card .arkhron-climate-weather-brand span { color: #b87568; }
+.arkhron-climate-weather-card .arkhron-climate-weather-heading { display: flex; gap: 11px; align-items: center; margin: 15px 0 10px; }
+.arkhron-climate-weather-card .arkhron-climate-weather-icon { flex: 0 0 38px; text-align: center; font-size: 29px; color: var(--Arkhron Climate-accent); }
+.arkhron-climate-weather-card .arkhron-climate-weather-heading h3 { font: bold 21px Georgia, serif; color: #f5ead7; margin: 0 0 3px; padding: 0; border: 0; }
+.arkhron-climate-weather-card .arkhron-climate-weather-tier { color: var(--Arkhron Climate-accent); font-size: 10px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.65px; }
+.arkhron-climate-weather-card .arkhron-climate-weather-temperature { background: #17131788; border: 1px solid #ffffff20; border-radius: 3px; text-align: center; color: #f1e5cb; padding: 5px; font-weight: bold; font-size: 16px; }
+.arkhron-climate-weather-card .arkhron-climate-weather-body { padding: 7px 9px; }
+.arkhron-climate-weather-card .arkhron-climate-weather-section { margin: 6px 0; padding: 7px 9px; background: #302a2c; border-left: 2px solid #bea77b; border-radius: 3px; }
+.arkhron-climate-weather-card .arkhron-climate-weather-section h4 { color: #e7d3a8; font-size: 10px; text-transform: uppercase; letter-spacing: .6px; margin: 0 0 4px; border: 0; padding: 0; font-weight: bold; }
+.arkhron-climate-weather-card .arkhron-climate-weather-section p { color: #eee6d9; margin: 0; }
+.arkhron-climate-weather-card .arkhron-climate-weather-section p + p { margin-top: 7px; }
+.arkhron-climate-weather-card .benefit { border-color: #88ac8b; }
+.arkhron-climate-weather-card .benefit h4 { color: #b1d5b3; }
+.arkhron-climate-weather-card .penalty { border-color: #c68981; }
+.arkhron-climate-weather-card .penalty h4 { color: #eeb1a8; }
+.arkhron-climate-weather-card .thermal { border-color: #8ca5be; }
+.arkhron-climate-weather-card .thermal h4 { color: #bacfe3; }
+.arkhron-climate-weather-card footer { color: #c8b694; font-size: 9px; text-align: center; padding: 8px; letter-spacing: 2px; border-top: 1px solid #73614b; background: #171317; }

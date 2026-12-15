@@ -1,0 +1,217 @@
+# Terras centrais | Cap. 2
+Abadia dos Quatro Nichos|Abendland, bosque|Quatro nichos vazios rodeiam um altar rachado.|Religião CD 12: reconhecer o antigo culto; limpar o altar.|Dádiva: 1d6 PV temporários para cada devoto até o próximo descanso longo.|Uma inscrição alerta sobre uma cripta ainda fechada.
+Torre do Lenhador|Floresta ocidental|Uma torre de vigia coberta de hera conserva um mapa sob o piso.|Investigação CD 12.|Mapa de um caminho para evitar um desvio de 1 hora.|O mapa tem décadas; confirme os marcos.
+Vila das Cinzas Frias|Arredores de Walstein|Casas carbonizadas cercam um poço intacto.|Investigação CD 15.|15 PO em moedas e uma lembrança imperial.|Os objetos podem pertencer a sobreviventes.
+Capela da Estrada Larga|Rota de Altenheim|Um abrigo de pedra acolhe viajantes sob símbolos desgastados.|Religião CD 12 ou restaurar o abrigo.|Descanso curto em local protegido.|Outro viajante pode pedir auxílio.
+Jardim do Carvalho Branco|Bosque central|Uma clareira abriga uma árvore colossal e bancos de pedra.|Natureza CD 12.|Dois dias de rações para uma pessoa e água limpa.|Colher em excesso estraga o local.
+Casa do Cartógrafo|Oeste, estrada secundária|Uma cabana guarda desenhos de rios e vales.|Investigação CD 12.|Mapa local e kit de cartografia simples.|Uma anotação aponta para uma cheia recente.
+Salão dos Fundidores|Rock-Teeth|Um antigo posto de fundição guarda moldes e ferramentas.|Ferramentas de ferreiro CD 12.|Ferramentas de ferreiro ou 20 PO em metal.|O teto requer inspeção antes da entrada.
+Estação do Contrapeso|Stehlenwald, montanhas|Um elevador abandonado tem um compartimento de manutenção.|Investigação CD 15.|Componentes avaliados em 25 PO.|O mecanismo só funciona após reparo.
+Aqueduto Esquecido|Rauland, vale|Arcos cobertos de musgo escondem uma cisterna.|Investigação CD 12.|Água potável e um esconderijo seguro para 1 descanso curto.|Uma passagem inferior está inundada.
+Mina do Quartzo Azul|Rock-Teeth|Cristais azulados brilham numa galeria rasa.|Natureza CD 15.|Gemas comuns no valor de 30 PO.|A galeria profunda é instável.
+Santuário dos Mineiros|Rauland|Pequenos lampiões de ferro cercam uma estátua de pedra.|Religião CD 12 ou deixar uma oferenda simbólica.|Um personagem recebe vantagem no próximo teste de Atletismo subterrâneo, até o próximo descanso longo.|Os mineiros locais podem visitar o santuário.
+Oficina da Campainha|Stehlenwald, subúrbio|Uma oficina vazia contém relógios parados.|Ferramentas de funileiro CD 15.|Relógio de bolso sem magia, 20 PO.|O proprietário pode ter deixado uma carta.
+Mirante de Osea|Margem do lago|Um pavilhão deserto oferece vista ampla da água.|Percepção CD 12.|Identificar uma rota costeira e um ancoradouro seguro.|O vento forte impede repouso longo.
+Fortim da Névoa|Unterland|Um posto militar afunda lentamente no brejo.|Investigação CD 15.|Corda, óleo e 10 PO em suprimentos.|A saída de madeira está deteriorada.
+Marco da Guarnição|Unterland, estrada elevada|Um pilar militar tem compartimento de mensagens.|Investigação CD 12.|Bilhete com informação sobre uma passagem pública.|A mensagem pode estar desatualizada.
+Pomar Afogado|Unterland|Árvores frutíferas crescem em terreno parcialmente alagado.|Natureza CD 12.|Três rações e sementes úteis.|A água estagnada não é potável.
+Balsa de Pedra|Unterland, margem firme|Uma velha estação de travessia conserva um pequeno galpão.|Investigação CD 12.|Remo, corda e abrigo de chuva.|A balsa desapareceu há muito tempo.
+Casa das Cheias|Nordenland|Uma moradia sobre pilares guarda um baú acima da água.|Atletismo CD 12.|Cobertor e 2 rações.|Um sinal indica que a família pode voltar.
+Poço de Landhaus|Nordenland, estrada|Um poço coberto sobreviveu à tempestade.|Natureza CD 12.|Reabastecer água do grupo.|A tampa precisa ser recolocada.
+Observatório de Cinzas|Mt. Vengeance, distância segura|Um posto de pesquisa vazio contém amostras vulcânicas.|Arcanismo CD 15.|Amostras minerais, 25 PO, e notas sobre tremores.|Retorne se houver novas erupções.
+Capela do Sino Partido|Nordenland|Uma igreja em ruínas mantém um sino de bronze inteiro.|Religião CD 12.|Inspiração Heroica para um personagem que dedique tempo à memória dos mortos.|O sino não deve ser retirado sem acordo local.
+Refúgio do Vento|Nordenland, montes|Um abrigo escavado na rocha conserva lenha seca.|Sobrevivência CD 12.|Abrigo para descanso curto e uma carga de lenha.|Divida o espaço com viajantes, se presentes.
+Arco dos Mercadores|Estrada central|Uma arcada deserta possui um nicho identificado por um brasão comercial.|Investigação CD 12.|Um vale de mercadorias equivalente a 15 PO.|O vale depende de comerciante disposto a aceitá-lo.
+Cemitério das Espadas|Fronteira oriental|Lâminas sem fio marcam sepulturas anônimas.|História CD 12.|Carta que revela a história de uma antiga batalha.|Levar os objetos funerários pode ofender familiares.
+Forte da Garganta|Grey Spine, lado imperial|Uma guarita desocupada domina o vale.|Percepção CD 12.|Identificar o melhor caminho público da região.|O local não pertence necessariamente ao grupo.
+Horto dos Apotecários|Bosque central|Frascos e canteiros sobrevivem junto a uma antiga casa.|Natureza CD 15.|Ingredientes para um kit de herbalismo, 15 PO.|Algumas plantas são impróprias para consumo.
+Arquivo do Pedágio|Rota de Altenheim|Um cartório arruinado guarda registros em compartimento seco.|Investigação CD 12.|Pista sobre proprietários e caminhos antigos.|O documento não concede autoridade legal.
+Costa das Âncoras|Abendland, praia rochosa|Destroços de uma embarcação jazem acima da maré.|Investigação CD 12.|Uma bolsa com 20 PO e um espelho de bronze.|Observe a maré antes de se aproximar.
+Ponte dos Peregrinos|Abendland, rio|Um arco antigo protege um pequeno nicho votivo.|Religião CD 12.|Um personagem recupera 1d4 PV, uma única vez.|A ponte pode necessitar de reparos.
+Cripta dos Pedreiros|Rauland|Um relevo revela uma câmara de descanso de antigos artesãos.|Investigação CD 15.|Planta arquitetônica e uma medalha de prata, 20 PO.|Respeitar a sepultura permite obter a pista sem saqueá-la.
+# Terras sombrias | Cap. 3
+Capela da Última Aurora|Raevo|Um vitral alaranjado permanece inteiro na escuridão.|Religião CD 12.|Inspiração Heroica para um personagem que reze pela volta da luz.|A dádiva não altera grande cataclismo.
+Viveiro de Sunstretch|Floresta de Sunstretch|Canteiros protegidos entre sequoias preservam ervas.|Natureza CD 12.|Ervas medicinais, 15 PO.|Retire apenas brotos excedentes.
+Farol sem Sol|Black Bay|Uma torre deserta guarda uma lente polida.|Investigação CD 15.|Lente de navegação, 25 PO.|O piso superior está parcialmente quebrado.
+Casa da Lua Gravada|Stillborn Forest|Um abrigo de caçador tem símbolos lunares na porta.|Sobrevivência CD 12.|Abrigo para descanso curto e 2 rações.|A luz deve ser mantida discreta.
+Cripta do Sino Mudo|Soma, necrópole rural|Um mausoléu tem inscrição dedicada a uma família desaparecida.|História CD 12.|Diário funerário com pista de herdeiros.|Os pertences funerários devem permanecer.
+Poço das Raízes Negras|Dark Wood|Um poço antigo está protegido por raízes retorcidas.|Natureza CD 15.|Água limpa após filtragem; um frasco de óleo no nicho.|Evite danificar as raízes.
+Posto dos Barqueiros|Tithewater|Uma cabana flutuante está presa à margem.|Investigação CD 12.|Corda, remo e mapa de ancoradouros.|A estrutura pode se soltar na cheia.
+Moinho de Vidro|Glasswater Lake|Rodas de moinho imóveis guardam um depósito.|Investigação CD 15.|Farinha seca equivalente a 4 rações.|O grão restante está úmido.
+Santuário da Chama|Fallowheart, arredores|Uma chama pequena arde num nicho de pedra.|Religião CD 12.|Um personagem recupera 1d4 PV uma vez.|Não é prova de que os deuses retornaram.
+Pousada das Lanternas Cobertas|Estrada de Raevo|A antiga hospedaria tem porão seco e portas resistentes.|Investigação CD 12.|Abrigo para descanso curto e lenha.|O local pode ser usado por outros viajantes.
+Jardim dos Espinhos|Dark Wood, borda|Uma estufa quebrada protege plantas resistentes.|Natureza CD 15.|Antitoxina comum ou ingredientes de 20 PO.|Algumas espécies são venenosas.
+Estação de Vapor|Roiling River|Uma plataforma de pedra aproveita o calor natural da água.|Natureza CD 12.|Lugar aquecido para secar roupas; recuperar equipamento encharcado.|A água perto das saídas é escaldante.
+Marcos do Desfiladeiro|Elian Pass|Três placas de pedra conservam distâncias antigas.|História CD 12.|Mapa de rotas comerciais e de um abrigo público.|Fronteiras e postos mudam.
+Gruta do Ar Frio|Valley of Mists|Uma cavidade baixa deixa passar uma brisa limpa.|Sobrevivência CD 15.|Abrigo resguardado da névoa para descanso curto.|Não explore galerias instáveis.
+Torre do Observador|Grey Spine|Uma velha torre de sinais apresenta uma janela aberta.|Percepção CD 12.|Vista elevada sobre a rota e um diário de vigia.|Evite a escadaria quebrada.
+Ermida da Esperança|Sunstretch, caminho florestal|Uma pedra dourada está sobre um altar modesto.|Religião CD 12.|Vantagem no próximo teste contra medo antes do descanso longo, uma vez.|A pedra fica no altar.
+Cemitério Inundado|Black Mire|Lápides emergem de um terreno lamacento.|Investigação CD 12.|Placa com nomes úteis para uma investigação.|Não escave as sepulturas.
+Estação da Passarela|Black Mire|Uma plataforma de madeira guarda um caixa de ferramentas.|Atletismo CD 12.|Martelo, pregos e corda.|A estrutura não suporta peso excessivo.
+Refúgio do Junco|Black Mire|Juncos cercam uma ilha de terra firme.|Sobrevivência CD 12.|Abrigo para descanso curto e material de reparo.|A ilha não garante segurança à noite.
+Poço de Carvão|Soma, povoado rural|Um deposito fechado conserva combustível seco.|Investigação CD 12.|Lenha e carvão suficientes para dois fogos.|Pode pertencer a uma comunidade próxima.
+Arquivo das Casas|Terras sombrias, vila deserta|Papéis protegidos por cera registram antigas dívidas.|Investigação CD 15.|Pista histórica sobre uma propriedade ou família.|A posse dos papéis pode gerar disputa.
+Ossuário do Viajante|Raevo|Um nicho votivo na estrada contém um pequeno estojo.|Religião CD 12.|Uma vela, água limpa e 10 PO em óbolos autorizados por inscrição.|Deixe a oferenda para outros necessitados se não precisar.
+Ilha das Redes Secas|Lake Iorta|Uma ilhota guarda redes em um galpão tombado.|Sobrevivência CD 12.|Pescar até 3 rações se houver tempo.|A água exige embarcação adequada.
+Torre da Marla|Margem de rio, fora de assentamentos|Uma torre de pedágio abandonada conserva um livro de travessias.|Investigação CD 12.|Informação sobre balsas e antigos ancoradouros.|O livro é antigo.
+Lagar das Uvas Pálidas|Soma, área rural|Um lagar desativado guarda barris lacrados.|Investigação CD 15.|Vasilhame e vinho comum, 15 PO.|Cheque a qualidade antes de beber.
+Sótão dos Pombos|Malkovia, periferia|Um sótão fechado preserva correspondências.|Investigação CD 12.|Carta com pista de um contato disposto a ajudar.|A correspondência é privada.
+Cisterna dos Rebeldes|Raevo, ruína|Um alçapão revela reserva antiga de mantimentos.|Investigação CD 15.|Três rações e um cantil.|Distribua com quem reivindicar a reserva.
+Marco do Sol Ausente|Campo de Terras sombrias|Um relógio solar inutilizado tem uma frase gravada.|História CD 12.|Uma pista sobre a época anterior ao grande cataclismo.|O monumento não dissipa a escuridão.
+Casa dos Reparos|Arteriyan, margem|Um galpão fluvial contém breu e tábuas.|Ferramentas de carpinteiro CD 12.|Reparo simples de embarcação.|O material pode ser propriedade de um barqueiro.
+Câmara da Luz Guardada|Ruína de capela|Um espelho alinhado reflete uma lanterna para um nicho oculto.|Investigação CD 12 ou alinhar luz e espelho.|Gema de 25 PO e símbolo religioso antigo.|O mecanismo não requer magia.
+# Bosques e rios | Cap. 4
+Ponte da Rosa Silvestre|Vale fluvial|Uma ponte antiga floresce apesar da estação.|Natureza CD 12.|Água limpa e três flores raras, 10 PO.|Colha sem cortar as raízes.
+Ermida do Juramento|Estrada de cavaleiros|Um altar e uma espada de pedra marcam um juramento antigo.|Religião CD 12 ou renovar um juramento sincero.|Inspiração Heroica para um personagem.|Não exige obrigação sobrenatural automática.
+Clareira da Quarta Estação|Grove Maze, bosque|Quatro árvores exibem estações diferentes.|Natureza CD 15.|Vantagem no próximo teste de Sobrevivência antes do descanso longo.|A Névoa Escura pode mudar a área.
+Pavilhão das Águas|Rio de Bosques e rios|Um pavilhão com mosaicos de peixes protege uma fonte.|Investigação CD 12.|Água potável e abrigo curto.|Os mosaicos indicam uma rota fluvial.
+Moinho das Três Rodas|Vale agrícola|Três rodas imóveis têm marcas de ordem crescente.|Investigação CD 12 ou girá-las pela ordem indicada.|Um nicho com 20 PO em moedas antigas.|O moinho permanece propriedade local se houver dono.
+Pomar da Canção|Bosque ribeirinho|Árvores produzem uma melodia ao vento.|Natureza CD 12.|Quatro rações de frutas.|Não corte os galhos.
+Portal da Folha Dourada|Grove Maze|Um arco de raízes guarda uma pedra com um relevo de folha.|Arcanismo CD 15.|Atalho narrativo de até 1 hora dentro do mesmo hex.|A saída não leva a outro plano.
+Fonte do Cervo|Colina arborizada|Uma pequena fonte em forma de cervo verte água clara.|Religião CD 12.|Um personagem recupera 1d4 PV uma vez.|Não é possível engarrafar a dádiva.
+Refúgio do Cavaleiro|Próximo de Lamesdhonneur|Uma torre de pedra abriga uma sela e um diário.|Investigação CD 12.|Uma corda, cobertor e pista sobre uma antiga ordem.|A sela tem marca de propriedade.
+Salão das Pedras Cantantes|Bosque élfico|Pedras produzem notas quando tocadas pela chuva.|Investigação CD 15 ou repetir a sequência marcada.|Compartimento com gema de 25 PO.|Não force as pedras.
+Jardim de Vidro|Vale sob névoa|Orquídeas crescem entre arbustos cobertos de gelo.|Natureza CD 15.|Ingrediente de herbalismo, 20 PO.|As plantas não resistem ao calor.
+Círculo dos Bondmakers|Bosque isolado|Um círculo de pedra conserva símbolos de pacto.|Religião CD 15.|Informação sobre costumes dos espíritos locais.|Nenhum pacto é imposto aos personagens.
+Mirante do Arco-Íris|Great Falls, arredores|Uma saliência segura permite observar as quedas.|Percepção CD 12.|Mapa mental da região; vantagem no próximo teste de navegação local.|Não se aproxime da borda.
+Barco dos Peregrinos|Rio navegável|Uma embarcação antiga foi preservada sob um telheiro.|Ferramentas de carpinteiro CD 12.|Uso temporário do barco com consentimento de seu guardião, se houver.|O casco exige inspeção.
+Casa de Verão|Colina fértil|Uma casa rural vazia conserva mantimentos.|Investigação CD 12.|Duas rações e abrigo de chuva.|Pode ter sido abandonada apenas temporariamente.
+Ilha dos Sinos|Sailgraves|Sinos corroídos emergem de um templo insular.|Investigação CD 15.|Uma pequena relíquia de prata, 25 PO, se retirada licitamente.|A maré limita o acesso.
+Ancoradouro do Viajante|Sailgraves, margem segura|Uma doca antiga protege barcos do vento.|Veículos aquáticos CD 12.|Abrigo para reparar embarcação e 1 descanso curto.|Não permaneça se a névoa escurecer.
+Jardim Submerso|Sailgraves|Um mosaico de jardim emerge na baixa-mar.|Investigação CD 12.|Fragmento de mapa élfico antigo.|A maré volta em pouco tempo.
+Marco do Outono|Bosque de colinas|Um pedestal com folhas gravadas marca uma rota ancestral.|História CD 12.|Indicação de um povoado e distância aproximada.|O caminho pode ter mudado.
+Pedra do Solstício|Campo aberto|Um monólito projeta sombra sobre símbolos de estação.|Natureza CD 12.|Pista sobre a estação e um manancial próximo.|A Névoa Escura pode alterar o clima.
+Gruta da Bruma Quente|Caldeira, borda segura|Uma caverna ventilada recebe vapor morno.|Natureza CD 12.|Secar equipamentos e descansar brevemente.|Evite fissuras quentes.
+Templo do Ramo Partido|Floresta|Um altar abandonado tem raízes crescendo sobre o piso.|Religião CD 12.|1d6 PV temporários para um personagem.|Não há manifestação divina garantida.
+Arquivo das Folhas|Ruína élfica|Placas de casca impermeável conservam inscrições.|História CD 15.|Pista sobre caminhos e história élfica.|Registre as inscrições sem destruí-las.
+O Lago dos Espelhos|Vale entre colinas|Um lago calmo reflete sinais esculpidos na margem.|Investigação CD 12 ou ler pelo reflexo.|Mapa de uma trilha oculta.|O reflexo não é uma profecia.
+Casa das Tecelãs|Aldeia rural|Um tear antigo guarda fios coloridos e um estojo.|Investigação CD 12.|Tecidos de 15 PO.|Podem ser revendidos apenas se abandonados de fato.
+Ponte de Água Clara|Vale fluvial|Uma pequena passagem de pedra abriga um nicho de oferendas.|Religião CD 12.|Uma poção de cura comum deixada para viajantes necessitados.|A inscrição pede reposição quando possível.
+Escada das Samambaias|Encosta florestal|Degraus cobertos de vegetação levam a uma plataforma.|Sobrevivência CD 12.|Mirante e rota de contorno de um riacho.|O caminho não é seguro para carroças.
+Pomar do Inverno|Vale afetado pela névoa|Frutas congeladas persistem num pomar protegido.|Natureza CD 12.|Três rações após descongelamento.|O gelo pode voltar com a névoa.
+Capela do Luar|Estrada rural|Uma capela sem teto guarda um nicho voltado para a lua.|Religião CD 12.|Um personagem recebe vantagem no próximo teste de Intuição até descanso longo.|O efeito é homebrew e temporário.
+Portão dos Mil Rios|Ruínas de canal|Uma placa diz que a água corre do alto ao baixo; três símbolos têm alturas diferentes.|Investigação CD 12 ou ordenar pela altura.|Compartimento com 20 PO e mapa de vaus.|Não é necessário atravessar a água para resolver.
+# Terras áridas | Cap. 5
+Templo dos Três Ângulos|Deserto, ruína dragonborn|Um portal mostra triângulo, quadrado e círculo.|Investigação CD 12: alinhar símbolos aos nichos iguais.|Uma gema de 30 PO.|O templo pode ter valor religioso para locais.
+Fonte dos Peregrinos|Estrada sagrada|Um santuário aberto conserva uma cisterna.|Religião CD 12 ou limpar a fonte.|Água potável para o grupo.|Não esgote a reserva.
+Torre dos Incêndios|Pinhal dos Shattered Peaks|Uma torre de alerta está desocupada.|Percepção CD 12.|Vista ampla e aviso de áreas queimadas.|O vigia pode retornar.
+Pomar de Pedra|Therpena, colinas|Terraços antigos protegem figueiras.|Natureza CD 12.|Quatro rações.|Não danifique a irrigação.
+Vinhedo Abandonado|Therpena|Uma adega de pedra conserva barris selados.|Investigação CD 12.|Vinho comum, 20 PO.|Confirme que não pertence a viticultores.
+Cisterna do Sol|Deserto setentrional|Uma tampa geométrica protege água de degelo.|Investigação CD 15.|Reabastecimento de água.|Feche a cisterna ao sair.
+Arco de Granito|Shattered Peaks|Uma arcada monumental abriga um pequeno nicho.|História CD 12.|Medalhão antigo, 25 PO.|Não retire peças estruturais.
+Oficina do Escultor|Ember Cairn, arredores|Moldes e ferramentas foram guardados em uma caixa.|Investigação CD 12.|Ferramentas de pedreiro, se sem proprietário.|Uma escultura identifica seu autor.
+Santuário da Brasa|Estrada de Ember Cairn|Um braseiro ritual está apagado.|Religião CD 12 ou realizar homenagem respeitosa.|Inspiração Heroica para um personagem.|Não constitui indulgência oficial da Inquisição.
+Abrigo do Contraforte|Desfiladeiro|Uma antiga guarita tem paredes robustas.|Sobrevivência CD 12.|Descanso curto protegido da chuva e vento.|O acesso pode ficar fechado após tremores.
+Jardim da Laranjeira|Faro, vale fértil|Uma nascente nutre árvores frutíferas.|Natureza CD 12.|Três rações e água.|Compartilhe com agricultores próximos.
+Moinho do Corova|Margem do rio|Um moinho conserva uma pequena reserva de farinha.|Investigação CD 12.|Quatro rações.|O moinho pode estar apenas fora de uso.
+Marco das Duas Correntes|Bifurcação do Corova|Uma coluna registra trajetos de barcos.|História CD 12.|Mapa de portos e pontos de abastecimento.|Confira a navegabilidade atual.
+Galeria da Luz Vertical|Templo ancestral|A luz de uma claraboia atinge um símbolo no chão.|Investigação CD 12 ou reproduzir o símbolo.|Uma caixa com 25 PO em antiguidades comuns.|O chão tem fissuras laterais.
+Pedreira Encerrada|Montes próximos a Ember Cairn|Um depósito está intacto acima de um paredão.|Investigação CD 15.|Ferramentas e pedra polida, 20 PO.|Não entre em áreas de extração instáveis.
+Casa do Pastor|Colinas secas|Um abrigo vazio tem uma pequena despensa.|Sobrevivência CD 12.|Duas rações e cobertor.|Um pastor pode voltar antes da noite.
+Oásis das Colunas|Deserto, mesa rochosa|Uma poça sombreada recebe água por fissura.|Natureza CD 15.|Água após verificar potabilidade.|A reserva demora a se renovar.
+Ruína dos Ventos|Cânion desértico|Uma torre antiga possui uma varanda firme.|Percepção CD 12.|Vista sobre trilhas e um atalho de 1 hora.|Evite setores inclinados.
+Estação de Peregrinação|Estrada patrulhada|Um abrigo tem nomes de viajantes gravados na parede.|Investigação CD 12.|Pista sobre mosteiro ou aldeia próxima.|O posto não é uma pousada garantida.
+Capela dos Sinos Pequenos|Therpena|Pequenos sinos tocam com o vento quente.|Religião CD 12.|1d6 PV temporários para um visitante.|Não é preciso retirar os sinos.
+Horto da Erva Seca|Faro, floresta|Uma comunidade antiga cultivava ervas resistentes à seca.|Natureza CD 15.|Ingredientes de herbalismo, 20 PO.|Não colha toda a produção.
+Ponte Ancestral do Leste|Shattered Peaks|Uma passagem de pedra permanece em bom estado.|Investigação CD 12.|Travessia segura de um cânion local.|Avalie a chegada antes de cruzar.
+Mirante do Golfo|Costa de Therpena|Uma plataforma calcária domina a praia.|Percepção CD 12.|Descobrir ancoradouro ou caminho costeiro.|Não há abrigo contra tempestades.
+Biblioteca das Placas|Ruína dragonborn|Placas de pedra preservam medidas e símbolos.|História CD 15.|Conhecimento arquitetônico e indicação de outro marco.|Não é um grimório de magia.
+Adega do Peregrino|Toletum, encostas|Uma adega abandonada conserva garrafas e utensílios.|Investigação CD 12.|Recipientes e suprimentos de 15 PO.|O dono pode ser identificado por um selo.
+Ermida do Escudo|Estrada de montanha|Um relevo representa um escudo sobre um viajante.|Religião CD 12.|Vantagem no próximo teste de Constituição contra clima até descanso longo.|Dádiva temporária.
+Câmara de Areia Dourada|Ruína desértica|O piso tem desenhos geométricos e nicho sob areia.|Investigação CD 15.|Uma gema de 35 PO.|A entrada deve permanecer acessível.
+Refúgio da Chuva Rara|Montanhas arborizadas|Uma cobertura de pedra canaliza água para um tanque.|Natureza CD 12.|Água e abrigo para descanso curto.|Deixe o sistema intacto.
+Memorial dos Pedreiros|Ember Cairn, estrada|Pedras gravadas recordam artesãos desaparecidos.|História CD 12.|Pista sobre uma antiga obra e um reparador local.|Respeite as inscrições.
+Marco de Cerâmica|Estrada de Faro|Azulejos coloridos representam rio, árvore e porto.|Investigação CD 12.|Identificar o caminho correto para uma fonte próxima.|Uma peça faltante dificulta a leitura.
+# Terras geladas | Cap. 6
+Salão das Runas Frias|Grarjord, tundra|Um abrigo de pedra tem inscrições e um banco seco.|História CD 12.|Abrigo para descanso curto e um mapa rústico.|Não force uma porta congelada.
+Sepulcro do Remador|Fiorde de Halsfjord|Uma pedra memorial mostra um barco e um remo.|História CD 12.|Pista sobre antigas travessias.|O túmulo não precisa ser saqueado.
+Cabana do Lenhador de Neve|Floresta costeira|Uma cabana preserva lenha seca e um cobertor.|Sobrevivência CD 12.|Abrigo e lenha para duas fogueiras.|Deixe uma reserva para o próximo viajante.
+Fonte sob o Gelo|Tundra|Água corre sob uma camada de gelo fino em ponto acessível.|Natureza CD 12.|Água potável.|Verifique a firmeza da margem.
+Marco de Frostmere|Margem segura|Uma coluna mostra marcas antigas de espessura de gelo.|Investigação CD 12.|Pista de travessias históricas.|Não garante gelo seguro atualmente.
+Santuário do Vento Norte|Passo de montanha|Um altar baixo abriga uma pequena fita votiva.|Religião CD 12.|Vantagem no próximo teste de Constituição contra frio antes do descanso longo.|Não protege contra gelo sobrenatural.
+Posto do Trenó|Thockan Pass|Um abrigo conserva patins de trenó e ferramentas.|Ferramentas de carpinteiro CD 12.|Reparo simples de trenó.|Material destinado a viajantes.
+Gruta de Pele Seca|Haeysor Mountains|Uma cavidade profunda mantém peles fora da neve.|Sobrevivência CD 12.|Cobertor de inverno e abrigo curto.|Não explore além da área estável.
+Mirante de Holgar|Costa, penhasco seguro|Um posto de sinais observa o estreito.|Percepção CD 12.|Informação sobre correntes e ancoradouros.|Não substitui carta náutica.
+Oficina de Tyburn|Porto, periferia|Um galpão naval abandonado contém cordas.|Investigação CD 12.|Corda e material naval, 15 PO.|Confirme propriedade.
+Pedra dos Clãs|Estrada de Grarjord|Uma pedra com emblemas registra antigas rotas.|História CD 12.|Conhecimento sobre fronteiras tradicionais.|Não é autorização para cruzá-las.
+Clareira da Raposa|Foxwood Range|Um círculo protegido de pinheiros esconde bagas.|Natureza CD 12.|Duas rações.|Deixe alimento para a fauna.
+Ponte do Degelo|Isbryteralva|Uma antiga ponte de troncos permanece acima da corrente.|Investigação CD 12.|Passagem e abrigo ribeirinho.|Verifique os apoios antes de usar.
+Cabana do Pescador|Lake Jakkan|Um galpão guarda redes e pequenos anzóis.|Sobrevivência CD 12.|Até 3 rações de peixe com tempo.|Pesque da margem segura.
+Torre de Vigília|Grensfal Mountains|Uma plataforma protege um diário de vigia.|Investigação CD 15.|Pista sobre uma garganta de montanha.|O diário pode estar antigo.
+Horto do Degelo|Skuggiskogr, bosque|Ervas crescem junto a uma nascente abrigada.|Natureza CD 15.|Ingredientes medicinais, 15 PO.|Não pise nos brotos.
+Ermida da Fogueira|Kandar, vale|Um braseiro cercado por bancos conserva carvão.|Religião CD 12 ou reacender com lenha.|Inspiração Heroica para um personagem.|Não é proteção contra predadores.
+Porto de Inverno|Shadow Storm Gulf|Um pequeno ancoradouro tem um telheiro firme.|Veículos aquáticos CD 12.|Reparo leve e descanso curto.|Observe a maré.
+Marco do Gelo Antigo|Próximo à ponte montanhosa, lado seguro|Uma placa de pedra documenta a expansão do gelo.|Arcanismo CD 15.|Pista sobre onde evitar gelo sobrenatural.|Não permite atravessar a frente de gelo.
+Armazém do Fortim|Rota de Fort Kentigern|Uma caixa lacrada contém suprimentos de emergência.|Investigação CD 12.|Três rações e um cantil.|Deixe registro para quem mantém a reserva.
+Gruta das Cinzas|Cinderghast, margem segura|Uma caverna rasa contém fragmentos de pedra vulcânica.|Natureza CD 12.|Minerais decorativos, 15 PO.|Evite áreas com fumaça intensa.
+Pedra Prismática|Tundra rochosa|Cristais multicoloridos crescem numa rocha antiga.|Arcanismo CD 15.|Fragmentos soltos, 25 PO.|Não quebre a formação principal.
+Câmara dos Contrapesos|Deepvault, entrada estável|Uma porta tem dois pesos de mesmo símbolo.|Investigação CD 15 ou encaixá-los nos suportes correspondentes.|25 PO em objetos comuns de metal.|A galeria profunda pode estar alagada.
+Poço de Gelo Azul|Vale montanhoso|A luz se reflete em cristais junto a uma nascente.|Natureza CD 12.|Água e gema comum, 10 PO.|Não avance sobre o gelo fino.
+Memorial de Caçadores|Thrull, tundra|Marcos de madeira rodeiam um abrigo de vento.|História CD 12.|Informações sobre trilhas de caça antigas.|Não recolha oferendas.
+Refúgio do Corvo|Estrada de Borgund|Uma pequena torre conserva um banco e fogão.|Sobrevivência CD 12.|Descanso curto protegido.|Pode ser usada por mensageiros.
+Casa das Redes|Halsfjord|Redes secas pendem de um galpão junto ao fiorde.|Investigação CD 12.|Material de pesca e corda.|O proprietário pode retornar.
+Gruta dos Ecos|Montanhas Njucka|Marcas antigas apontam para um salão protegido.|Percepção CD 12.|Abrigo e pista sobre a rota local.|A saída deve permanecer visível.
+Marco de Madeira Esculpida|Rota de Runeheim|Um poste mostra paisagens do caminho.|História CD 12.|Localização de um abrigo público.|A neve pode esconder o caminho.
+Altar do Abrigo|Solheim, arredores|Um círculo de pedras protege uma chama ritual.|Religião CD 12.|1d6 PV temporários para um personagem.|A chama não deve ser levada.
+# Canais e pântanos | Cap. 7
+Farol da Névoa Verde|Bite Bay, costa|Uma torre guarda uma lente e livro de correntes.|Investigação CD 12.|Carta costeira útil.|O farol precisa de manutenção.
+Píer dos Remadores|Traughafen|Um galpão desocupado tem remos e cordas.|Investigação CD 12.|Reparo leve para embarcação.|Confirme propriedade.
+Capela das Marés|Margem do canal|Um altar tem conchas e sinais de antigos navegantes.|Religião CD 12.|Inspiração Heroica para um personagem.|Não retire as conchas votivas.
+Cisterna do Mercado|Hauthoff-Canais e pântanos|Uma cisterna mantida por antigos comerciantes ainda está acessível.|Natureza CD 12.|Água após verificar potabilidade.|A reserva é comunitária.
+Arca do Barqueiro|Canal secundário|Uma arca contém uma placa com o nome de um barqueiro.|Investigação CD 12.|Devolvê-la pode render 10 PO.|O conteúdo tem dono.
+Pavilhão do Campanário|Distrito elevado|Um terraço conserva um mapa de canais.|Investigação CD 12.|Orientação para chegar ao cais adequado.|O mapa pode estar desatualizado.
+Horto do Apotecário|Rua tranquila|Canteiros protegidos crescem perto de uma antiga botica.|Natureza CD 15.|Ervas, 15 PO, se autorizada a coleta.|Não se presume cura para a peste.
+Armazém das Âncoras|Traughafen|Uma sala seca guarda pregos, cordas e panos.|Investigação CD 12.|Suprimentos navais de 15 PO.|Pode haver um proprietário.
+Casa das Bandeiras|Porto|Um painel identifica sinais de porto e mar agitado.|História CD 12.|Guia de sinais marítimos.|Não substitui autorização portuária.
+O Jardim das Conchas|Borda da baía|Conchas ornamentais revestem uma fonte.|Natureza CD 12.|Conchas soltas de 10 PO.|Não remova decoração.
+Arquivo da Balsa|Canal|Um posto de bilhetes conserva registros antigos.|Investigação CD 12.|Pista sobre travessias e proprietários.|Não concede passagem livre.
+Poço da Praça|Hauthoff-Canais e pântanos|Um poço lacrado tem inscrição sobre qualidade da água.|Investigação CD 12.|Localizar uma fonte comunitária segura.|Não abra se houver interdição sanitária.
+Casa da Névoa|Periferia urbana|Um abrigo de pedra protege um banco seco.|Sobrevivência CD 12.|Descanso curto protegido do vento.|Não é garantia de segurança sanitária.
+Oficina do Oleiro|Rua lateral|Moldes e vasos intactos estão em depósito.|Investigação CD 12.|Vasilhame comum, 10 PO.|Identifique o proprietário.
+Passarela das Garças|Drenagem costeira|Uma plataforma permite ver os canais de cima.|Percepção CD 12.|Identificar caminho seco e estreito.|Não bloqueie o escoamento.
+Escada do Antigo Cais|Traughafen|Degraus chegam a uma plataforma protegida.|Investigação CD 12.|Ponto seguro de embarque em maré baixa.|A maré alta cobre o piso.
+Memorial da Maré|Bite Bay|Placas listam pessoas perdidas no mar.|História CD 12.|Pista sobre naufrágio antigo.|Respeite a memória dos mortos.
+Nicho das Lanternas|Viela ribeirinha|Um armário guarda óleo e uma lanterna.|Investigação CD 12.|Óleo e lanterna para viajantes.|Deixe o que não precisar.
+Pouso dos Mercadores|Estrada costeira|Uma pequena arcada resguarda bancos e um tanque.|Sobrevivência CD 12.|Abrigo curto e água após inspeção.|A água pode não ser potável.
+Guarita do Dique|Canal de contenção|Um posto velho protege um diagrama de comportas.|Investigação CD 15.|Informação sobre as rotas em maré alta.|Não mexa nas comportas sem autorização.
+Cofre dos Mapas|Porto, prédio antigo|Um compartimento seco guarda cartas náuticas.|Investigação CD 15.|Mapa regional, 20 PO, se abandonado.|Verifique sua atualidade.
+Santuário da Luz Esmeralda|Margem elevada|Uma pedra polida reflete a névoa iluminada.|Religião CD 12.|1d6 PV temporários a um personagem.|Não concede imunidade à doença.
+Casa das Redes Brancas|Traughafen|Uma varanda guarda redes de pesca e um cesto.|Sobrevivência CD 12.|Pescar 2 rações com tempo.|Use apenas redes sem dono ou emprestadas.
+Mercado Coberto Antigo|Hauthoff-Canais e pântanos|Uma galeria vazia abriga uma fonte e bancos.|Investigação CD 12.|Descanso curto e informação de rotas.|O mercado pode voltar a funcionar.
+Ancoradouro dos Pilares|Costa rochosa protegida|Um pequeno abrigo foi construído entre rochas.|Veículos aquáticos CD 12.|Atracar e reparar embarcação.|Evite correntes do Eye of the Sea.
+Gabinete das Conchas|Antiga loja|Uma coleção cataloga conchas da baía.|Natureza CD 12.|Identificar uma espécie e obter pista de local costeiro.|A coleção permanece junta.
+Ponte do Círculo|Canal|Um relevo mostra a ordem de três emblemas.|Investigação CD 12 ou repetir os símbolos.|Nicho com 15 PO destinados a manutenção, ou pista se não os retirar.|A ponte pode ser pública.
+Tratado das Águas|Edifício de arquivo|Uma prateleira seca guarda um manual de higiene.|Investigação CD 12.|Informação sobre cuidados sanitários locais.|Não substitui tratamento médico.
+Marco do Inverno|Estrada periférica|Um poste antigo marca um refúgio usado em neve seca.|História CD 12.|Abrigo curto e localização de via pública.|Não pertence ao grupo.
+Depósito do Marinheiro|Bite Bay|Uma caixa de madeira acima da maré tem um inventário.|Investigação CD 12.|Corda, cantil e óleo.|Devolva materiais identificados.
+# Costa e portos | Cap. 8
+Mirante dos Arrecifes|Ilhota externa|Uma plataforma antiga permite observar água e névoa.|Percepção CD 12.|Pista de carta náutica atualizada no porto.|Não navegue sem informação adequada.
+Casa do Navegador|Arbrumel|Uma sala preserva uma rosa dos ventos e cartas antigas.|Investigação CD 15.|Carta de referência histórica, 20 PO.|Não serve como Nautantlicus atual.
+Ponte das Máscaras|Vueami|Um nicho guarda máscaras antigas de carnaval.|História CD 12.|Máscara comum ornamentada, 10 PO, se abandonada.|Use conforme costumes locais.
+Ermida das Lanternas|Canal secundário|Um pequeno altar recebe luz das lâmpadas da rua.|Religião CD 12.|Inspiração Heroica para um personagem.|Não exige culto oficial.
+Pátio da Água Calma|Zitoean|Um pátio interno conserva um banco e fonte.|Investigação CD 12.|Descanso curto protegido.|Respeite moradores.
+Arquivo dos Pontilhões|Edifício antigo|Mapas mostram pontes e ilhas anteriores.|Investigação CD 12.|Orientação para uma rota de pedestres.|A cidade continua mudando.
+Oficina das Gôndolas|Arbrumel|Um galpão contém remos e ferramentas.|Ferramentas de carpinteiro CD 12.|Reparo leve de embarcação.|Confirme autorização.
+Capela do Viajante|Vueami|Uma antiga capela guarda um mosaico de barcos.|Religião CD 12.|Um personagem recupera 1d4 PV uma vez.|Dádiva homebrew.
+Jardim das Ilhas|Zitoean|Um jardim pequeno domina o canal.|Natureza CD 12.|Ervas comuns, 10 PO, se autorizadas.|Não prejudique moradores.
+Escada da Maré Baixa|Canal antigo|Uma plataforma surge quando a água recua.|Natureza CD 12.|Acesso a uma passagem curta de pedestres.|Saia antes da maré alta.
+Depósito do Arsenal|Arbrumel, área pública|Um galpão desativado tem marcas de antigos reparos navais.|Investigação CD 12.|Pista de oficina ou artesão ativo.|Não é acesso a material militar.
+Pavilhão das Cartas|Ke 'Centre|Um balcão fechado conserva guias comerciais.|Investigação CD 12.|Indicação de comerciantes e serviços.|Não autoriza crédito.
+Casa do Carnaval Branco|Vueami|Um salão sem uso guarda partituras antigas.|História CD 12.|Partitura rara, 15 PO, se sem proprietário.|Pode interessar a artistas.
+Ateliê do Carnaval Negro|Rua pública|Panos e esboços de máscaras estão em uma vitrine abandonada.|Investigação CD 12.|Modelo de máscara e história dos festejos.|Não implica envolvimento criminoso.
+Câmara da Rosa de Pedra|Canal histórico|Símbolos norte, sul, leste e oeste cercam um nicho.|Investigação CD 12 ou seguir a seta voltada ao sul.|Uma carta e gema de 20 PO.|A carta pode ser histórica.
+Porto das Âncoras Pequenas|Arbrumel|Um abrigo de barcos protege a margem.|Veículos aquáticos CD 12.|Atracação e descanso curto.|Verifique quem administra o posto.
+Pátio do Sino|Enducour, área pública|Um sino antigo marca horários nas inscrições.|História CD 12.|Compreender rotas públicas e horários de acesso.|Não dá entrada em prédio restrito.
+Ermida da Bruma|Ilhota próxima ao porto|Um santuário protege um nicho de pedra.|Religião CD 12.|Vantagem no próximo teste de Percepção na névoa até descanso longo.|Não dissipa a névoa sobrenatural.
+Casa das Quatro Pontes|Zitoean|Um painel de madeira indica destinos próximos.|Investigação CD 12.|Atalho local de até 30 minutos.|Confirme que a ponte ainda existe.
+Jardim do Espelho|Pátio de ilha|Um espelho de água reflete um mosaico ilegível diretamente.|Investigação CD 12 ou ler no reflexo.|Pista sobre a história da ilha.|Não é uma previsão.
+Galeria das Moedas Antigas|Ke 'Centre|Uma exposição desativada mostra cunhos históricos.|História CD 12.|Identificar moedas e seu valor histórico.|Não retirar peças expostas.
+Casa das Amarras|Canal portuário|Uma caixa de reparo guarda corda e estopa.|Investigação CD 12.|Materiais de 10 PO se disponíveis para viajantes.|Registre a retirada.
+Banco do Peregrino|Ponte de pedra|Um banco votivo protegido repousa sob um arco.|Religião CD 12.|1d6 PV temporários para um personagem.|Não impede quedas.
+Torre do Relógio das Marés|Margem do porto|Uma torre tem registros de marés antigas.|Investigação CD 15.|Entender horários e obter pista de desembarque.|Confirme com moradores.
+Cisterna das Ilhotas|Distrito residencial|Uma reserva de água protege a área de maré.|Natureza CD 12.|Água potável após inspeção.|A reserva pertence à comunidade.
+Passagem do Mosaico Azul|Viela costeira|Um mosaico mostra peixes seguindo uma seta.|Investigação CD 12.|Identificar via pública ao cais.|O caminho pode estar movimentado.
+Refúgio do Calor|Distrito de pedra|Uma galeria sombreada conserva bancos e água.|Sobrevivência CD 12.|Descanso curto durante calor extremo.|Não retire a água comunitária.
+Pavilhão do Frio|Canal protegido|Uma antiga casa de espera tem cobertores e braseiro.|Sobrevivência CD 12.|Abrigo curto contra frio extremo.|Deixe suprimentos para outros.
+Memorial dos Naufrágios|Borda do porto|Placas recordam barcos perdidos nos Misty Reefs.|História CD 12.|Pista sobre um navio e familiares sobreviventes.|Não presuma que exista tesouro recuperável.
+Arquivo das Ilhas Fundadoras|Edifício antigo de acesso permitido|Plantas de construção registram o terreno pantanoso original.|Investigação CD 15.|Mapa histórico e pista sobre fundações antigas.|Não use como prova de propriedade atual.

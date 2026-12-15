@@ -1,0 +1,217 @@
+# Terras centrais | Cap. 2
+Vale inundado|Uma enxurrada invade um vale arborizado; a água sobe dos dois lados.|Sobrevivência 15 para achar terreno alto|Atraso de 1 hora e 1d6 de dano contundente a quem ficar exposto.
+Estrada de Unterland|A via elevada cede sobre o pântano.|Investigação 15 para identificar o trecho firme|Perda de 1 hora recuperando a carga.
+Ponte de troncos|Uma ponte madeireira balança sobre um córrego.|Atletismo 12 para atravessar com corda|Quem escorregar sofre 1d6 contundente e precisa ser resgatado.
+Carvalho tombado|Uma árvore bloqueia a estrada para Altenheim.|Atletismo 15 ou ferramentas de carpinteiro 12|Desvio de 2 horas.
+Labirinto verde|A vegetação úmida do oeste encobre a trilha.|Sobrevivência 15|Perdem 2 horas reencontrando a estrada.
+Barranco de raízes|A margem desmorona sob os pés.|Salvaguarda de Destreza 15|1d6 contundente e queda em terreno inferior.
+Cinzas de Walstein|O piso de uma ruína carbonizada está oco.|Percepção 15 para detectar as tábuas falsas|1d6 contundente e passagem bloqueada.
+Portão sem chave|Um portal de ruína tem três símbolos: semente, árvore e cinza. A inscrição diz que tudo nasce e retorna ao pó.|Investigação 12; sequência semente, árvore, cinza|O mecanismo trava por 1 hora; outra entrada é possível.
+Névoa do lago Osea|A neblina apaga os marcos de navegação.|Sobrevivência 15 ou ferramentas de navegador|Atraso de 2 horas.
+Lago sob vendaval|Uma rajada arrasta a embarcação para longe da margem.|Atletismo 15 ou veículos aquáticos 15|Perda de uma provisão e necessidade de atracar.
+Falésia de Abendland|A maré cobre a estreita passagem costeira.|Natureza 12 para estimar a próxima baixa-mar|Esperam 3 horas ou contornam.
+Pedras soltas|Uma trilha das Rock-Teeth começa a deslizar.|Salvaguarda de Destreza 15|2d6 contundente; o caminho restante exige desvio.
+Mina esquecida|Estalos anunciam o colapso de uma galeria antiga.|Investigação 15 para localizar saída estável|A saída principal fica soterrada; 2d6 contundente a quem não sair.
+Elevador de Stehlenwald|A plataforma emperra entre dois níveis.|Ferramentas de ferreiro 15 ou Investigação 15|A equipe espera 2 horas por assistência.
+Válvula de vapor|Um tubo rompe na passagem subterrânea.|Salvaguarda de Destreza 15|2d6 fogo a quem permanecer na área.
+Aqueduto obstruído|Água acumulada ameaça inundar uma escadaria.|Investigação 15 para localizar comporta de alívio|O grupo precisa voltar e perde 1 hora.
+Engrenagens desalinhadas|Três rodas numeradas 2, 4 e 8 devem ser colocadas em ordem crescente; uma seta indica a menor primeiro.|Investigação 12 ou solução direta|O mecanismo para e exige reparo de 30 minutos.
+Estática urbana|Na passagem de tubos, o cabelo se arrepia e as faíscas se intensificam.|Arcanismo 15 para reconhecer a descarga e esperar|1d8 elétrico aos expostos.
+Trilha do Grey Spine|Uma aresta estreita não comporta carros.|Atletismo 15 ou escolher rota alternativa|A carga pesada deve ser transferida, custando 2 horas.
+Muralha arruinada|Pedras de uma fortificação antiga começam a cair.|Salvaguarda de Destreza 12|1d6 contundente.
+Atoleiro de Unterland|Uma montaria ou carro afunda no lodo.|Atletismo 15 com equipamento|Uma roda se quebra; reparo de 1 hora.
+Pântano ilusório|Reflexos escondem a profundidade de uma poça.|Natureza 12|Uma mochila cai na água; perde-se 1 provisão.
+Rio de Nordenland|O rio rompe os marcos da estrada após chuvas.|Sobrevivência 15 para achar travessia segura|Contorno de 3 horas.
+Vendaval de Nordenland|Telhas e galhos voam sobre um caminho aberto.|Salvaguarda de Destreza 15|1d6 contundente.
+Casa abandonada|Uma casa inundada oferece abrigo, mas tem fundação instável.|Investigação 12|O abrigo precisa ser abandonado e perde-se 1 hora.
+Chuva de cinzas|Mt. Vengeance cobre a estrada de pó quente.|Salvaguarda de Constituição 15|1d6 fogo e tosse que atrasa 30 minutos.
+Tremor vulcânico|Fendas se abrem diante de uma caravana.|Salvaguarda de Destreza 15|2d6 contundente; rota interrompida.
+Pulso arcano|Pedras próximas ao vulcão vibram com energia.|Arcanismo 15 para achar intervalo seguro|1d8 força a quem tentar cruzar imediatamente.
+Marco imperial|Três placas apontam para Altenheim, mas duas foram viradas; marcas de rodas indicam uma estrada larga.|Investigação 12|O grupo segue uma rota errada por 1 hora.
+Caravana encalhada|Mercadores bloqueiam uma passagem estreita com o eixo partido.|Ferramentas de carpinteiro 12 ou Atletismo 15|Aguardar 2 horas ou tomar desvio.
+# Terras sombrias | Cap. 3
+Escuridão de grande cataclismo|A luz de uma lanterna revela dois caminhos negros sem marcos.|Sobrevivência 15|Atraso de 2 horas.
+Raízes de Stillborn|Raízes sinuosas prendem as botas em uma descida.|Salvaguarda de Destreza 12|1d6 contundente e deslocamento interrompido.
+Copa sem estrelas|A floresta apaga qualquer referência celeste.|Sobrevivência 15 usando marcos terrestres|O grupo retorna ao ponto inicial e perde 1 hora.
+Árvore oca|O solo entre troncos gigantes cede sobre uma cavidade.|Percepção 15|1d6 contundente e resgate necessário.
+Sunstretch silenciosa|A neblina oculta a orientação entre sequoias.|Sobrevivência 15|Desvio de 2 horas.
+Marcas do Solar Grove|Pedras com desenhos de aurora, meio-dia e crepúsculo cercam uma passagem; o texto pede o curso do sol.|Investigação 12; ordenar aurora, meio-dia, crepúsculo|Porta permanece fechada; há rota externa de 1 hora.
+Dark Wood|O caminho está coberto por vegetação espinhosa imóvel.|Natureza 15|1d6 perfurante e atraso de 30 minutos.
+Black Mire|Uma crosta de lama esconde água profunda.|Sobrevivência 15|Quem afundar fica imobilizado até receber auxílio; perde 1 hora.
+Passarela apodrecida|Tábuas antigas tremem sobre o brejo.|Investigação 12|Uma tábua quebra; 1d6 contundente.
+Gás do brejo|Bolhas emergem de uma poça com odor forte.|Natureza 15 para contornar|Salvaguarda de Constituição 12 ou 1d6 veneno.
+Roiling River|Vapor cobre um trecho de corredeiras aquecidas.|Natureza 15 ou veículos aquáticos 15|2d6 fogo aos atingidos pela água.
+Margem escaldante|Uma nascente quente cruza o caminho.|Percepção 12 para achar pedras secas|1d6 fogo.
+Tithewater transbordado|A chuva arrasta parte do caminho ribeirinho.|Atletismo 15 com corda|1d6 contundente e perda de 1 hora.
+Glasswater nebuloso|O lago reflete a névoa e oculta a costa.|Ferramentas de navegador 15|Atraso de 2 horas.
+Arteriyan dividido|Dois braços de rio parecem navegáveis, mas só um apresenta marcas recentes de barcos.|Investigação 12|A embarcação encalha e perde 2 horas.
+Black Bay|Vento brusco ameaça um barco de pesca.|Veículos aquáticos 15|Um compartimento alaga; uma provisão é perdida.
+Elian Pass|Uma rocha caída interrompe a passagem controlada.|Atletismo 15 ou negociação de auxílio|Atraso de 2 horas.
+Valley of Mists|Uma névoa fria esconde bifurcações de caverna.|Sobrevivência 15|Atraso de 3 horas.
+Eco de caverna|Três galerias ecoam; somente uma deixa entrar uma corrente de ar.|Percepção 12; seguir a corrente|Retorno obrigatório após 30 minutos.
+Teto fraturado|Uma caverna exibe poeira caindo de fissuras.|Investigação 15|2d6 contundente aos expostos e saída bloqueada.
+Chuva negra|Chuva contínua encharca bolsas e mantos.|Sobrevivência 12 para proteger provisões|Perde-se uma provisão do grupo.
+Lama profunda|O terreno suga as rodas de uma carroça.|Atletismo 15|Atraso de 2 horas.
+Relâmpago distante|A tempestade torna uma crista exposta perigosa.|Natureza 15 para buscar abrigo|1d8 elétrico ao personagem exposto.
+Vitral apagado|Um santuário possui quatro velas; a inscrição pede acender a que está voltada para o leste, representado por um sol gravado.|Religião 12 ou solução direta|Gasta-se 30 minutos descobrindo outra entrada.
+Porão de Malkovia|Água sobe por uma escada na cidade inferior.|Investigação 15 para achar uma saída elevada|O grupo perde 1 hora e uma provisão molhada.
+Ponte ossária|O piso de uma ponte antiga apresenta rachaduras.|Percepção 15|1d6 contundente; desvio necessário.
+Sino distante|O som de um sino na penumbra confunde a direção da aldeia.|Sobrevivência 12|Desvio de 1 hora.
+Campo estéril|A terra escura não oferece alimento suficiente.|Natureza 15 para localizar raízes comestíveis|Consome-se uma provisão adicional.
+Barco à deriva|Uma pequena embarcação sem tripulação bloqueia o canal.|Atletismo 12 ou veículos aquáticos 12|Atraso de 1 hora.
+Ponte sob inspeção|Um posto fechado exige documentação que a chuva tornou ilegível.|Persuasão 15 ou Investigação 12 para localizar via pública|Aguardam 2 horas.
+# Bosques e rios | Cap. 4
+Rio sem vau|Uma corrente cristalina se torna profunda em poucos passos.|Sobrevivência 15|Desvio de 2 horas.
+Cachoeira de Lamesdhonneur|A trilha molhada passa junto à queda.|Salvaguarda de Destreza 15|2d6 contundente.
+Pontes dos mil rios|Uma pequena ponte foi deslocada pela corrente.|Atletismo 15 com cordas|Atravessam por outro ponto, perdendo 1 hora.
+Planície alagada|Chuvas fora de época submergem lavouras e estrada.|Sobrevivência 15|Atraso de 2 horas e uma provisão perdida.
+Gelo de verão|A Névoa Escura cobre o campo com gelo inesperado.|Salvaguarda de Destreza 12|1d6 contundente.
+Chuva de inverno|O degelo súbito transforma uma ravina em torrente.|Salvaguarda de Destreza 15|2d6 contundente aos expostos.
+Estação trocada|Um calor sufocante surge em pleno inverno.|Sobrevivência 12 para ajustar roupas e ritmo|Atraso de 1 hora.
+Galhos vitrificados|Chuva congelante torna árvores frágeis.|Percepção 15 para identificar queda iminente|1d6 contundente.
+Esporos escuros|A névoa altera os fungos e torna o ar irritante.|Natureza 15 para achar rota ventilada|Salvaguarda de Constituição 12 ou 1d6 veneno.
+Cortina de trepadeiras|Cipós fecham a senda antiga sem agir como criaturas.|Atletismo 15 ou ferramentas apropriadas|Atraso de 1 hora e 1d6 cortante aos expostos.
+Grove Maze|Os caminhos parecem repetir a mesma clareira.|Sobrevivência 15 marcando o percurso|Atraso de 2 horas.
+Pedras do pacto|Quatro pedras mostram água, raiz, flor e fruto; a inscrição pede o caminho do crescimento.|Natureza 12 ou ordenar água, raiz, flor, fruto|A passagem permanece fechada; desvio de 1 hora.
+Estrada feérica|Uma senda termina diante de árvores idênticas, mas apenas uma tem sombra coerente.|Investigação 15|Retorno ao último marco, perdendo 1 hora.
+Círculo de cogumelos|Pegadas somem no limite de um círculo.|Arcanismo 15 para reconhecer o limiar|Atravessar sem cuidado desloca o grupo para uma clareira próxima, custando 2 horas.
+Ponte das oferendas|Uma pequena ponte antiga reage a uma inscrição de gratidão; um nicho mostra mãos vazias.|Religião 12 ou oferecer uma palavra de agradecimento|A ponte não se revela; contorno de 1 hora.
+Reflexo invertido|Uma rocha gravada junto a um lago tem letras espelhadas.|Investigação 12 ou ler no reflexo|Perde-se 30 minutos procurando o marco seguinte.
+Sinos da floresta|Sinos de madeira indicam a saída, mas um eco repete a mesma nota.|Percepção 15; seguir o som original|Atraso de 1 hora.
+Colina encharcada|A encosta de argila desprende-se sob a chuva.|Salvaguarda de Destreza 15|2d6 contundente.
+Pólen sufocante|Uma rajada espalha pólen espesso sobre a trilha.|Salvaguarda de Constituição 12|1d6 veneno.
+Sailgraves à vista|Uma corrente leva a embarcação em direção a destroços.|Veículos aquáticos 15|Perda de 1 hora e reparo posterior.
+Ilhota traiçoeira|O chão pantanoso de uma ilha cede.|Sobrevivência 15|Atraso de 1 hora e equipamento encharcado.
+Sussurros nos destroços|Eco e neblina confundem a direção da costa.|Sobrevivência 15|Atraso de 2 horas.
+Maré entre ilhas|A água separa duas ilhotas antes que o grupo retorne.|Natureza 15 para prever a maré|Espera de 3 horas.
+Templo da Névoa|Vapor intenso oculta uma borda da caldeira.|Percepção 15|1d6 contundente e necessidade de resgate.
+Fissura quente|Uma pequena saída de vapor aquece o solo próximo.|Natureza 12|1d6 fogo.
+Bosque sem folhas|A névoa escura muda o terreno e apaga marcos floridos.|Sobrevivência 15|Desvio de 2 horas.
+Portão de hera|Uma inscrição pede que se deixe intacta a planta viva; o ferrolho está sob folhas soltas.|Investigação 12 ou afastar folhas cuidadosamente|A porta emperra, atrasando 30 minutos.
+Moinho parado|Uma comporta desalinhada ameaça romper uma ponte rural.|Investigação 15|A travessia fica fechada por 2 horas.
+Vila isolada|Uma ponte destruída impede moradores de alcançar provisões.|Atletismo 15 ou ferramentas de carpinteiro 15|A ajuda exige 2 horas extras; o grupo pode contornar.
+Campo seco|A Névoa Escura seca a nascente que abasteceria a jornada.|Natureza 15 para encontrar água alternativa|Consome-se uma provisão adicional.
+# Terras áridas | Cap. 5
+Desfiladeiro dos Shattered Peaks|Pedras soltas recobrem uma trilha junto ao abismo.|Salvaguarda de Destreza 15|2d6 contundente.
+Ponte provisória|A estrutura de madeira de uma estrada sagrada geme.|Investigação 15|Desvio de 2 horas.
+Mesa desértica|A sombra desaparece e a água começa a escassear.|Sobrevivência 15|Consome-se água adicional do grupo.
+Colunas erodidas|Vento desprende fragmentos de uma formação de arenito.|Salvaguarda de Destreza 12|1d6 contundente.
+Tormenta de poeira|Areia encobre os marcos da estrada.|Sobrevivência 15|Atraso de 2 horas.
+Leito seco|O riacho sazonal já evaporou.|Natureza 15|Consome-se uma provisão adicional.
+Calor de Therpena|O sol castiga uma encosta de vinhedos.|Salvaguarda de Constituição 12|Atraso de 1 hora para repouso.
+Terraço desmoronado|Um muro de pomar cai sobre a trilha.|Atletismo 15|Desvio de 1 hora.
+Canal de irrigação|Um canal rompe e corta a estrada.|Ferramentas de pedreiro 15 ou Investigação 15|Atraso de 2 horas.
+Água disputada|Dois canais precisam receber água; a placa mostra que ambos devem permanecer abertos pela metade.|Investigação 12 ou solução direta|A comporta permanece fechada; moradores pedem reparo de 1 hora.
+Corova em cheia|Água de degelo ameaça uma travessia.|Sobrevivência 15|Desvio de 2 horas.
+Bifurcação do Corova|A corrente leva o barco ao braço errado do rio.|Veículos aquáticos 15|Atraso de 2 horas.
+Faro ressequido|Folhas estalam sob os pés e o ar anuncia fogo próximo.|Natureza 15|O grupo precisa desviar por 2 horas.
+Incêndio de copa|Chamas distantes atravessam pinheiros; a passagem está bloqueada.|Sobrevivência 15 para achar rota segura|2d6 fogo aos expostos e retirada obrigatória.
+Fumaça na estrada|A fumaça de um incêndio reduz a visibilidade.|Salvaguarda de Constituição 15|1d6 veneno e atraso de 1 hora.
+Torre de vigia|Um posto de incêndio tem sinalizadores marcados com montanha, bosque e vila; a placa indica alertar a vila primeiro.|Investigação 12 ou solução direta|Perde-se 30 minutos recuperando o sinal.
+Pinhal fechado|Árvores jovens formam uma barreira densa na encosta.|Sobrevivência 12|Desvio de 1 hora.
+Rocha vulcânica|Pedras quebradiças escondem uma fenda.|Percepção 15|1d6 cortante.
+Ponte ancestral|Uma ponte colossal de pedra está sem parte do parapeito.|Atletismo 15|1d6 contundente; resgate necessário.
+Templo geométrico|Um portal dragonborn mostra triângulo, quadrado e pentágono; a inscrição pede ordem pelo número de lados.|Investigação 12 ou solução direta|O portal não abre; desvio de 1 hora.
+Torre inclinada|Uma ruína pende sobre um cânion.|Investigação 15 para localizar piso firme|2d6 contundente aos expostos.
+Clarabóia antiga|A luz incide sobre três marcas; apenas uma coincide com o símbolo do portão.|Investigação 12|Atraso de 30 minutos.
+Granito de Ember Cairn|Uma carga de pedra bloqueia a estrada da pedreira.|Atletismo 15 ou negociar auxílio|Atraso de 2 horas.
+Andaime instável|Uma tábua de construção solta cai em uma via estreita.|Salvaguarda de Destreza 12|1d6 contundente.
+Escadaria dos peregrinos|Uma escada congestionada tem um trecho quebrado.|Persuasão 12 para organizar passagem|Atraso de 1 hora.
+Catacumba seca|O corredor de uma ruína tem poeira caindo do teto.|Investigação 15|2d6 contundente e desvio.
+Estuário do Golfo dos Leões|A maré torna um banco arenoso inacessível.|Natureza 12|Espera de 3 horas.
+Costa de Therpena|O vento move areia sobre uma via costeira.|Sobrevivência 12|Atraso de 1 hora.
+Fonte selada|Uma cisterna antiga apresenta tampa de contrapeso; dois encaixes têm o mesmo símbolo.|Investigação 15 ou alinhar os símbolos|A tampa emperra; procura-se outra fonte durante 1 hora.
+Estrada interrompida|Uma fissura corta a estrada patrulhada entre povoados.|Atletismo 15 com corda ou contorno|Atraso de 2 horas.
+# Terras geladas | Cap. 6
+Nevasca de Grarjord|A tundra desaparece sob neve soprada.|Sobrevivência 15|Atraso de 2 horas.
+Frio rastejante|O vento penetra as vestes durante uma travessia.|Salvaguarda de Constituição 15|1d6 frio; abrigo necessário.
+Lago Frostmere|Rachaduras surgem no gelo.|Percepção 15 para achar trecho seguro|1d6 frio e resgate necessário.
+Rio congelado|A superfície branca esconde correnteza sob gelo fino.|Natureza 15|1d6 frio e perda de 1 hora.
+Avalanche dos Teeth|Um estrondo anuncia neve em movimento.|Salvaguarda de Destreza 15|2d6 contundente e soterramento parcial; auxílio imediato.
+Passo Thockan|Neve cobre pedras soltas em uma descida.|Atletismo 15|1d6 contundente e atraso de 1 hora.
+Fiorde de Halsfjord|A maré sobe sobre a passagem rochosa.|Natureza 15|Espera de 3 horas.
+Bruma no fiorde|A névoa encobre o acesso ao porto.|Ferramentas de navegador 15|Atraso de 2 horas.
+Estreito de Holgar|Correntes fortes arrastam a embarcação.|Veículos aquáticos 15|Atraso de 2 horas e equipamento molhado.
+Costado de Tyburn|Gelo aderido torna o desembarque escorregadio.|Acrobacia 12|1d6 contundente.
+Tundra sem marcos|Os rastros desaparecem sob o vento.|Sobrevivência 15|Desvio de 2 horas.
+Foxwood Range|Pinheiros cobertos de neve cedem sob o peso.|Percepção 15|1d6 contundente.
+Trilha de raposa|Pegadas cruzam uma rota humana abandonada; marcos de pedra indicam a passagem real.|Sobrevivência 12|Atraso de 1 hora.
+Isbryteralva|A corrente de degelo quebra blocos de gelo perto da margem.|Atletismo 15 com corda|1d6 contundente e atraso.
+Lake Jakkan|Gelo de borda esconde a água aberta.|Percepção 15|1d6 frio.
+Skuggiskogr|O bosque escuro oculta uma ravina coberta de neve.|Percepção 15|2d6 contundente.
+Ormralva|A água fria bloqueia um caminho de terra.|Sobrevivência 15|Desvio de 2 horas.
+Shadow Storm Gulf|O vento muda durante uma travessia.|Veículos aquáticos 15|Uma provisão cai na água e é preciso atracar.
+gelo sobrenatural distante|O avanço sobrenatural do gelo torna a trilha intransitável.|Arcanismo 15 ou procurar rota alternativa|Atraso de 3 horas; não se atravessa a frente de gelo sobrenatural.
+Ponte de gelo de Volgen|Rajadas atravessam uma expansão de gelo antigo.|Sobrevivência 15|Atraso de 2 horas e retorno ao abrigo.
+Fort Kentigern|O caminho até a fortificação está coberto de placas congeladas.|Acrobacia 15|1d6 contundente.
+Cinderghast|Bruma de fumaça oculta uma encosta costeira.|Percepção 15|Desvio de 1 hora.
+Estrondo primordial|Uma súbita alteração elemental rompe a superfície gelada.|Arcanismo 15 para reconhecer sinais e afastar-se|1d8 força aos expostos.
+Runas do abrigo|Runas mostram vento, neve e teto; a inscrição pede o símbolo da proteção.|Investigação 12 ou escolher teto|A porta permanece fechada; abrigo alternativo leva 1 hora.
+Pedras de travessia|Três marcos apresentam pegadas em direção ao sul, norte e leste; o mapa indica o rio a leste.|Investigação 12|Desvio de 1 hora.
+Fenda de gelo|Uma rachadura estreita divide o caminho.|Atletismo 15 com equipamento|1d6 contundente; resgate imediato.
+Trenó encalhado|O trenó afunda em neve fofa.|Atletismo 12|Atraso de 1 hora.
+Lenha úmida|A madeira recolhida não sustenta uma fogueira.|Sobrevivência 12|Perdem 1 hora buscando abrigo adequado.
+Deepvault inundado|A água sobe em uma galeria subterrânea.|Investigação 15 para localizar saída|Atraso de 1 hora e 1d6 frio aos expostos.
+Passo dos Grensfal|Uma cornija de neve esconde a borda da montanha.|Percepção 15|2d6 contundente; travessia interrompida.
+# Canais e pântanos | Cap. 7
+Eye of the Sea|Correntes puxam a embarcação para os pilares rochosos.|Veículos aquáticos 15|Casco danificado; 2 horas de reparo.
+Maré da Bite Bay|A água sobe rapidamente junto ao cais.|Percepção 12|Uma provisão é perdida.
+Canal obstruído|Detritos represam água e bloqueiam uma pequena ponte.|Atletismo 15|Atraso de 1 hora.
+Vala transbordada|Uma vala de drenagem não comporta a água do mar.|Investigação 15 para achar passagem elevada|Desvio de 1 hora.
+Neblina esmeralda|A névoa verde mascara a silhueta dos cais.|Sobrevivência 12|Atraso de 1 hora.
+Pilar marítimo|Ondas batem em rochas durante aproximação costeira.|Veículos aquáticos 15|Atraso de 2 horas.
+Píer de Traughafen|A madeira encharcada parte sob a carga.|Salvaguarda de Destreza 12|1d6 contundente e carga molhada.
+Guincho do porto|Uma roldana trava e interrompe a descarga no cais.|Ferramentas de carpinteiro 15|Atraso de 1 hora.
+Portão de quarentena|Sinais de triagem apontam para duas filas; o aviso indica a fila de viajantes sem carga.|Investigação 12|Aguardam 1 hora na fila errada.
+Água suspeita|Um barril apresenta odor e coloração incomuns.|Medicina 12 para reconhecer contaminação|Perda de uma provisão se descartado após consumo; salvaguarda CON 12 ou 1d6 veneno.
+Ruas sob névoa|Uma praça de Hauthoff-Canais e pântanos fica sem visibilidade.|Sobrevivência 12|Atraso de 30 minutos.
+Escada do cais|Musgo e água tornam os degraus perigosos.|Acrobacia 12|1d6 contundente.
+Mercado lotado|Carros e barracas bloqueiam a rua principal.|Persuasão 12 para achar passagem|Atraso de 30 minutos.
+Ponte baixa|A maré alta impede que barcos passem sob um arco.|Natureza 12|Espera de 2 horas.
+Canal das comportas|Duas comportas têm marcas de entrada e saída; o aviso indica abrir primeiro a saída.|Investigação 12 ou solução direta|A passagem permanece fechada por 1 hora.
+Mapa úmido|Um mapa de canais tem a tinta borrada, mas o farol e o campanário são visíveis.|Investigação 12|Desvio de 1 hora.
+Sino do High Belfry|Uma escada de manutenção tem degraus quebrados.|Atletismo 15|1d6 contundente e retorno ao térreo.
+Vento costeiro|Uma rajada derruba caixas no caminho do porto.|Salvaguarda de Destreza 12|1d6 contundente.
+Neve seca|A neve oculta pedras nas vielas.|Percepção 12|1d6 contundente.
+Muro de contenção|Uma rachadura deixa água entrar num beco.|Investigação 15|O beco é fechado; atraso de 1 hora.
+Barca de travessia|Um cabo se rompe, deixando a barca à deriva.|Atletismo 15 ou veículos aquáticos 15|Atraso de 1 hora.
+Sinal marítimo|Um painel de bandeiras indica círculos para porto e triângulos para perigo; a entrada segura tem círculos.|Investigação 12 ou solução direta|Aguardam 30 minutos por instruções.
+Abrigo na encosta|Um deslizamento de terra corta a estrada próxima à cidade.|Sobrevivência 15|Desvio de 2 horas.
+Chuva escassa|O poço de uma pequena comunidade está baixo.|Natureza 12|Consome-se uma provisão adicional.
+Armazém inundado|A água invade depósitos junto ao cais.|Atletismo 15 ou escolher saída elevada|Uma provisão do grupo se perde.
+Corredor sanitário|Uma via está interditada por medidas contra a peste.|Persuasão 12 ou seguir o desvio indicado|Atraso de 1 hora.
+Cais escuro|Uma lâmpada apagada deixa uma abertura entre tábuas invisível.|Percepção 12|1d6 contundente.
+Passagem do oleiro|Uma viela estreita tem caixas empilhadas prestes a cair.|Investigação 12|Atraso de 30 minutos.
+Aviso de maré|Uma placa indica três marcas de altura; a linha da água já cobre a primeira.|Natureza 12 para prever o fechamento|Espera de 2 horas.
+Âncora presa|Uma embarcação está impedida de partir por um obstáculo submerso.|Veículos aquáticos 15|Atraso de 2 horas enquanto a tripulação resolve.
+# Costa e portos | Cap. 8
+Muralha de névoa|A neblina sobrenatural encobre os arrecifes.|Ferramentas de navegador 15|Atraso de 2 horas; não é seguro prosseguir.
+Misty Reefs|Um recife oculto surge junto ao casco.|Veículos aquáticos 15|Casco danificado; atracação e reparo.
+Nautantlicus antigo|A carta náutica não corresponde às marcas atuais dos arrecifes.|Investigação 15 ou obter carta atualizada|Atraso de 2 horas.
+Vozes na bruma|Vozes espectrais confundem os avisos da tripulação.|Percepção 15 para distinguir os sinais reais|Atraso de 1 hora.
+Quarentena portuária|O navio aguarda autorização em uma baía congestionada.|Persuasão 12 ou preencher os registros|Atraso de 2 horas.
+Canal de Arbrumel|Barcos de carga bloqueiam uma curva estreita.|Veículos aquáticos 12|Atraso de 1 hora.
+Ponte Water Strider|O piso úmido de uma ponte mostra pedras deslocadas.|Percepção 15|1d6 contundente.
+Ilhota pantanosa|O solo de uma margem desaba em um canal.|Salvaguarda de Destreza 12|1d6 contundente; resgate necessário.
+Degraus de Zitoean|A subida de um canal está coberta de limo.|Acrobacia 12|1d6 contundente.
+Lâmpadas apagadas|Um canal perde iluminação à noite.|Percepção 12|Atraso de 30 minutos ao reencontrar a saída.
+Mapa dos canais|O mapa mostra uma ponte errada, mas dois campanários servem de referência.|Investigação 12|Desvio de 1 hora.
+Maré no mercado|A água alcança as barracas do distrito Ke 'Centre.|Sobrevivência 12|Perda de uma provisão.
+Ponte giratória|Um mecanismo antigo trava antes de abrir; marcas indicam o encaixe correspondente.|Investigação 15 ou ferramentas de ferreiro 15|Atraso de 2 horas.
+Comporta numerada|Três portinholas trazem 1, 2 e 3; a placa pede liberar primeiro a mais baixa, 1.|Investigação 12 ou solução direta|A comporta fica fechada por 1 hora.
+Calor excepcional|A cidade enfrenta um dos períodos de calor extremo.|Salvaguarda de Constituição 15|1d6 fogo aos expostos; repouso de 1 hora.
+Frio excepcional|O frio extremo torna um trajeto marítimo penoso.|Salvaguarda de Constituição 15|1d6 frio; atraso de 1 hora.
+Multidão de Vueami|Visitantes ocupam uma ponte estreita durante festividades.|Persuasão 12|Atraso de 30 minutos.
+Carnaval branco|Máscaras e carros de festa bloqueiam marcos da rota.|Investigação 12|Desvio de 1 hora.
+Carnaval negro|Iluminação e decoração tornam uma rua difícil de reconhecer.|Percepção 12|Atraso de 30 minutos.
+Arsenal congestionado|Uma carga enorme impede o trânsito junto ao cais.|Persuasão 12 para combinar uma passagem|Atraso de 1 hora.
+Arco inundado|A maré encobre o arco inferior de uma passagem aquática.|Natureza 12|Espera de 2 horas.
+Fundações antigas|Uma parede racha junto a um edifício sobre as ilhas pantanosas.|Investigação 15|Desvio de 1 hora; 1d6 contundente aos expostos.
+Escada de Memoria|Um lance de escada leva a um patamar alagado.|Percepção 12|Atraso de 30 minutos.
+Pontes gêmeas|Duas pontes iguais levam a bairros diferentes; uma placa contém o brasão do destino.|Investigação 12|Desvio de 1 hora.
+Amarra rompida|Uma gôndola começa a afastar-se do cais.|Atletismo 12|Atraso de 1 hora aguardando outra.
+Corrente lateral|A água empurra a gôndola contra uma escada.|Veículos aquáticos 15|1d6 contundente aos passageiros expostos.
+Poço de maré|Um porão perto do canal começa a alagar.|Investigação 15 para localizar saída seca|Perda de 1 hora e equipamento encharcado.
+Enigma do navegador|Uma rosa dos ventos de pedra tem uma seta gravada apontando ao norte; a inscrição pede a direção oposta.|Investigação 12 ou indicar sul|A passagem permanece fechada; desvio de 1 hora.
+Reflexos de lanternas|Luzes nos canais confundem a aproximação de uma embarcação.|Percepção 15|Atraso de 1 hora.
+Portão de Enducour|Uma passagem fecha enquanto uma delegação ocupa o canal.|Persuasão 12 ou escolher rota pública|Atraso de 1 hora.

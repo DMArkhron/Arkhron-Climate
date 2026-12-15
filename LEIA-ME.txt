@@ -1,0 +1,18 @@
+ARKHRON CLIMATE 1.9.4
+Foundry VTT V14 · D&D5e
+
+INSTALAÇÃO
+Instale ou atualize pelo manifesto do GitHub. Para instalação manual, feche
+o Foundry e extraia a pasta arkhron-climate em Data/modules.
+
+CLIMA
+Execute Clima diário — Arkhron Climate. Confirme o clima detectado pelo
+Calendaria ou selecione a condição manualmente. Escolha Só mestre ou Enviar
+ao grupo. Os efeitos e testes são sugestões para aplicar à mesa.
+
+EXPLORAÇÃO
+Abra Compêndios > Arkhron Climate > Encontros aleatórios — Macros.
+Use o nível do grupo para encontros ou escolha uma região para desafios e
+pontos de interesse. Escolha Público ou Só mestre antes de publicar o sorteio.
+Para encontros de combate, escolha os blocos de estatísticas do seu cenário
+de acordo com os tipos e níveis de desafio sugeridos.
