@@ -1,0 +1,59 @@
+{
+  "id": "arkhron-climate",
+  "title": "Arkhron Climate",
+  "description": "Consulta em português, tabelas de perigo e ferimentos e macros para Grim Hollow — Quarta.",
+  "version": "1.9.3",
+  "authors": [
+    {
+      "name": "DM Arkhron"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "packs": [
+    {
+      "name": "encontros-macros",
+      "label": "Encontros aleatórios — Macros",
+      "path": "packs/encontros-macros",
+      "type": "Macro",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "encontros-tabelas",
+      "label": "Encontros aleatórios — Tabelas",
+      "path": "packs/encontros-tabelas",
+      "type": "RollTable",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Arkhron Climate",
+      "sorting": "m",
+      "packs": [
+        "encontros-macros",
+        "encontros-tabelas"
+      ]
+    }
+  ],
+  "styles": [
+    "styles/weather.css"
+  ],
+  "esmodules": [
+    "scripts/main.js",
+    "scripts/weather.js"
+  ],
+  "url": "https://github.com/DMArkhron/Arkhron-Climate",
+  "manifest": "https://raw.githubusercontent.com/DMArkhron/Arkhron-Climate/main/module.json",
+  "download": "https://github.com/DMArkhron/Arkhron-Climate/releases/download/v1.9.3/Arkhron-Climate-v1.9.3.zip"
+}
