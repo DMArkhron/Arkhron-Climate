@@ -7,7 +7,7 @@ const regions = {
 };
 
 const choice = await foundry.applications.api.DialogV2.wait({
-  window: { title: "Exploração — Arkhron Climate" },
+  window: { title: "Exploração — Arkhron - Climate" },
   content: "<p>Escolha o risco da região. Uma rolagem por dia de viagem, incluindo a noite.</p>",
   buttons: [
     { action: "hostile", label: "Hostil — d6" },
@@ -29,5 +29,5 @@ const outcome = roll.total <= 2
 await roll.toMessage({
   flavor: "<strong>Exploração — " + region.label + "</strong><br>" + outcome
     + "<br><em>Pontos de interesse podem ser introduzidos a critério do mestre.</em>",
-  speaker: { alias: "Exploração — Arkhron Climate" }
-}, { messageMode });
+  speaker: { alias: "Exploração — Arkhron - Climate" }
+}, game.modules.get("arkhron-climate").api.visibilityOptions(messageMode));

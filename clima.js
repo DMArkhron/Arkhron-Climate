@@ -9,7 +9,7 @@ const active = api.getActiveZone?.();
 const options = [{ id: "", name: "Zona ativa da cena" }, ...zones];
 const period = api.getCurrentWeatherPeriod?.();
 const selected = await foundry.applications.api.DialogV2.wait({
-  window:{title:"Clima — Arkhron Climate"},
+  window:{title:"Clima — Arkhron - Climate"},
   content:'<p>Qual zona representa o hex atual?</p><select name="zone">'+options.map(z=>'<option value="'+escape(z.id)+'"'+(z.id===active?.id?' selected':'')+'>'+escape(z.name)+'</option>').join("")+'</select>',
   buttons:[{action:"show",label:"Consultar clima",default:true,callback:(_event,button)=>button.form.elements.zone.value}],
   rejectClose:false
@@ -70,4 +70,4 @@ const html="<h3>Clima — "+escape(zone)+"</h3><p><strong>"+escape(current.label
   +"<p>Terreno difícil somente se o clima realmente impedir a passagem normal. Acampamento exige proteção do clima. Resolva uma consequência climática significativa por dia, por personagem exposto; não aplique dano ou Exaustão automaticamente.</p>";
 const messageMode = await game.modules.get("arkhron-climate").api.chooseVisibility();
 if (!messageMode) return;
-await foundry.documents.ChatMessage.create({speaker:{alias:"Clima — Arkhron Climate"},content:html,whisper:messageMode === "gm" ? game.users.filter(u=>u.isGM).map(u=>u.id) : []});
+await foundry.documents.ChatMessage.create({speaker:{alias:"Clima — Arkhron - Climate"},content:html,whisper:messageMode === "gm" ? game.users.filter(u=>u.isGM).map(u=>u.id) : []});

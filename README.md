@@ -1,4 +1,4 @@
-# 🌦️ Arkhron Climate — Foundry VTT
+# 🌦️ Arkhron - Climate — Foundry VTT
 
 Consulte o clima diário, prepare viagens e sorteie encontros para campanhas de fantasia no Foundry VTT.
 
@@ -18,15 +18,16 @@ Use o mesmo fluxo de clima e exploração em campanhas diferentes e escolha quan
 
 | Requisito | Versão |
 | --- | --- |
-| Foundry VTT | 14 |
-| Arkhron Climate | 1.9.4 |
+| Foundry VTT | 13.351+ na V13 ou V14 |
+| Arkhron - Climate | 1.9.8 |
+| [Calendaria](https://foundryvtt.com/packages/calendaria) | Obrigatório, em versão compatível com a sua geração do Foundry |
 
 ## 📦 Instalação
 
 1. Na tela inicial do Foundry, abra **Módulos Adicionais → Instalar Módulo**.
 2. Cole o endereço abaixo no campo **Manifest URL**.
 3. Clique em **Instalar** e aguarde o download.
-4. Abra o mundo e ative o **Arkhron Climate** em **Gerenciar Módulos**.
+4. Abra o mundo e ative o **Arkhron - Climate** em **Gerenciar Módulos**.
 
 ```text
 https://raw.githubusercontent.com/DMArkhron/Arkhron-Climate/main/module.json
@@ -34,18 +35,18 @@ https://raw.githubusercontent.com/DMArkhron/Arkhron-Climate/main/module.json
 
 ### Instalação manual
 
-1. Baixe o [ZIP da versão 1.9.4](https://github.com/DMArkhron/Arkhron-Climate/releases/download/v1.9.4/Arkhron-Climate-v1.9.4.zip).
+1. Baixe o [ZIP da versão 1.9.8](https://github.com/DMArkhron/Arkhron-Climate/releases/download/v1.9.8/Arkhron-Climate-v1.9.8.zip).
 2. Com o Foundry fechado, extraia o conteúdo para `Data/modules/arkhron-climate`.
 3. Confira se o manifesto está em `Data/modules/arkhron-climate/module.json`.
 4. Abra o Foundry e ative o módulo no mundo.
 
 ## 🎮 Primeiros passos
 
-- Abra **Clima diário — Arkhron Climate** na aba Macros.
+- Abra **Clima diário — Arkhron - Climate** na aba Macros.
 - Confirme a condição e escolha **Só mestre** ou **Enviar ao grupo**.
-- Explore **Compêndios → Arkhron Climate** para acessar as tabelas e macros.
+- Explore **Compêndios → Arkhron - Climate → Grim Hollow** para acessar as tabelas e macros do cenário. A macro **Consultar Clima — Calendaria** fica na raiz do compêndio de macros.
 
-O Calendaria é opcional para detecção automática. O compêndio de encontros declara D&D5e; o módulo usa conteúdo neutro em relação ao cenário. Para desenvolver, clone a `main` em `Data/modules/arkhron-climate` em um perfil de teste. A release contém o ZIP de distribuição.
+Instale e habilite o Calendaria antes de usar o módulo. O compêndio de encontros declara D&D5e; o módulo usa conteúdo neutro em relação ao cenário. Para desenvolver, clone a `main` em `Data/modules/arkhron-climate` em um perfil de teste. A release contém o ZIP de distribuição.
 
 ## 🔄 Atualizações
 
@@ -63,3 +64,7 @@ Abra uma [**Issue**](https://github.com/DMArkhron/Arkhron-Climate/issues) e incl
 ## 👤 Créditos
 
 **Desenvolvido por DM Arkhron** como módulo independente para o Foundry VTT.
+
+## Publicação de releases
+
+Cada atualização do Climate deve ter uma release no GitHub com o ZIP instalável e o `module.json` da mesma versão. Confirme os anexos antes de avançar o manifesto da `main`.

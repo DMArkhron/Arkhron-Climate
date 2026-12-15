@@ -1,21 +1,26 @@
 {
   "id": "arkhron-climate",
-  "title": "Arkhron Climate",
-  "description": "Clima, exploração e tabelas de encontros para campanhas de fantasia no Foundry VTT.",
-  "version": "1.9.4",
+  "title": "Arkhron - Climate",
+  "description": "Clima e exploração para Grim Hollow, com consulta independente ao Calendaria.",
+  "version": "1.9.8",
   "authors": [
     {
       "name": "DM Arkhron"
     }
   ],
   "compatibility": {
-    "minimum": "14",
-    "verified": "14"
+    "minimum": "13.351",
+    "maximum": "14"
+  },
+  "relationships": {
+    "requires": [
+      {"id": "calendaria", "type": "module"}
+    ]
   },
   "packs": [
     {
       "name": "encontros-macros",
-      "label": "Encontros aleatórios — Macros",
+      "label": "Clima e exploração — Macros",
       "path": "packs/encontros-macros",
       "type": "Macro",
       "system": "dnd5e",
@@ -26,7 +31,7 @@
     },
     {
       "name": "encontros-tabelas",
-      "label": "Encontros aleatórios — Tabelas",
+      "label": "Grim Hollow — Tabelas",
       "path": "packs/encontros-tabelas",
       "type": "RollTable",
       "system": "dnd5e",
@@ -38,7 +43,7 @@
   ],
   "packFolders": [
     {
-      "name": "Arkhron Climate",
+      "name": "Arkhron - Climate",
       "sorting": "m",
       "packs": [
         "encontros-macros",
@@ -55,5 +60,5 @@
   ],
   "url": "https://github.com/DMArkhron/Arkhron-Climate",
   "manifest": "https://raw.githubusercontent.com/DMArkhron/Arkhron-Climate/main/module.json",
-  "download": "https://github.com/DMArkhron/Arkhron-Climate/releases/download/v1.9.4/Arkhron-Climate-v1.9.4.zip"
+  "download": "https://github.com/DMArkhron/Arkhron-Climate/releases/download/v1.9.8/Arkhron-Climate-v1.9.8.zip"
 }

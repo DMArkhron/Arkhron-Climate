@@ -1,18 +1,19 @@
-ARKHRON CLIMATE 1.9.4
-Foundry VTT V14 · D&D5e
+ARKHRON - CLIMATE 1.9.8
+Foundry VTT V13.351+ e V14
+Calendaria é uma dependência obrigatória. Na V13, instale a versão do
+Calendaria compatível com essa geração pelo catálogo do Foundry.
 
-INSTALAÇÃO
-Instale ou atualize pelo manifesto do GitHub. Para instalação manual, feche
-o Foundry e extraia a pasta arkhron-climate em Data/modules.
+INSTALAÇÃO MANUAL
+Com o Foundry fechado, substitua a pasta arkhron-climate em Data/modules.
+Abra o mundo como mestre para reorganizar os documentos gerenciados.
 
-CLIMA
-Execute Clima diário — Arkhron Climate. Confirme o clima detectado pelo
-Calendaria ou selecione a condição manualmente. Escolha Só mestre ou Enviar
-ao grupo. Os efeitos e testes são sugestões para aplicar à mesa.
+GRIM HOLLOW
+Na aba Compêndios, abra Arkhron - Climate. As macros de exploração, os
+encontros e as tabelas do cenário ficam nas pastas internas Grim Hollow.
+Consultar Clima abre o painel com condições e sugestões de regras para a mesa.
 
-EXPLORAÇÃO
-Abra Compêndios > Arkhron Climate > Encontros aleatórios — Macros.
-Use o nível do grupo para encontros ou escolha uma região para desafios e
-pontos de interesse. Escolha Público ou Só mestre antes de publicar o sorteio.
-Para encontros de combate, escolha os blocos de estatísticas do seu cenário
-de acordo com os tipos e níveis de desafio sugeridos.
+CALENDARIA
+Consultar Clima — Calendaria fica na raiz do compêndio de macros. Ative o
+Calendaria e configure o clima da zona ativa. A macro mostra a condição atual
+e a temperatura disponível. Escolha se o resultado vai para o grupo ou só
+para o mestre. A consulta é somente leitura.
