@@ -19,7 +19,7 @@ Use o mesmo fluxo de clima e exploração em campanhas diferentes e escolha quan
 | Requisito | Versão |
 | --- | --- |
 | Foundry VTT | 13.351+ na V13 ou V14 |
-| Arkhron - Climate | 1.9.8 |
+| Arkhron - Climate | 1.9.9 |
 | [Calendaria](https://foundryvtt.com/packages/calendaria) | Obrigatório, em versão compatível com a sua geração do Foundry |
 
 ## 📦 Instalação
@@ -35,7 +35,7 @@ https://raw.githubusercontent.com/DMArkhron/Arkhron-Climate/main/module.json
 
 ### Instalação manual
 
-1. Baixe o [ZIP da versão 1.9.8](https://github.com/DMArkhron/Arkhron-Climate/releases/download/v1.9.8/Arkhron-Climate-v1.9.8.zip).
+1. Baixe o [ZIP da versão 1.9.9](https://github.com/DMArkhron/Arkhron-Climate/releases/download/v1.9.9/Arkhron-Climate-v1.9.9.zip).
 2. Com o Foundry fechado, extraia o conteúdo para `Data/modules/arkhron-climate`.
 3. Confira se o manifesto está em `Data/modules/arkhron-climate/module.json`.
 4. Abra o Foundry e ative o módulo no mundo.
