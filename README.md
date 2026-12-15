@@ -30,8 +30,10 @@ https://raw.githubusercontent.com/DMArkhron/Arkhron-Climate/main/module.json
 
 **Encounter & Enemies**
 
+O módulo tem repositório e releases próprios. [Arkhron - Encounter & Enemies](https://github.com/DMArkhron/Arkhron---Encounter-Enemies)
+
 ```text
-https://raw.githubusercontent.com/DMArkhron/Arkhron-Climate/main/encounter/module.json
+https://raw.githubusercontent.com/DMArkhron/Arkhron---Encounter-Enemies/main/module.json
 ```
 
 Para instalar manualmente, baixe o ZIP de cada módulo em [Releases](https://github.com/DMArkhron/Arkhron-Climate/releases) e extraia a pasta correspondente em `Data/modules`.
@@ -47,7 +49,7 @@ Se já usava o Climate com encontros, instale também o Encounter & Enemies e ab
 
 ## 🛠️ Desenvolvimento
 
-A raiz contém o Climate. A pasta [`encounter/`](encounter/) contém o Encounter & Enemies. Para testar o código, coloque cada árvore em sua própria pasta em `Data/modules`, usando o ID do manifesto como nome da pasta.
+Para testar o Climate, coloque a árvore deste repositório em `Data/modules/arkhron-climate`. O código do Encounter & Enemies está no [repositório independente](https://github.com/DMArkhron/Arkhron---Encounter-Enemies).
 
 Nas atualizações do Climate, publique a release com os ZIPs e seus manifestos. Verifique os anexos antes de avançar os manifestos públicos da `main`.
 
