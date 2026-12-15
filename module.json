@@ -1,8 +1,8 @@
 {
   "id": "arkhron-climate",
   "title": "Arkhron Climate",
-  "description": "Consulta em português, tabelas de perigo e ferimentos e macros para Grim Hollow — Quarta.",
-  "version": "1.9.3",
+  "description": "Clima, exploração e tabelas de encontros para campanhas de fantasia no Foundry VTT.",
+  "version": "1.9.4",
   "authors": [
     {
       "name": "DM Arkhron"
@@ -55,5 +55,5 @@
   ],
   "url": "https://github.com/DMArkhron/Arkhron-Climate",
   "manifest": "https://raw.githubusercontent.com/DMArkhron/Arkhron-Climate/main/module.json",
-  "download": "https://github.com/DMArkhron/Arkhron-Climate/releases/download/v1.9.3/Arkhron-Climate-v1.9.3.zip"
+  "download": "https://github.com/DMArkhron/Arkhron-Climate/releases/download/v1.9.4/Arkhron-Climate-v1.9.4.zip"
 }
