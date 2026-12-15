@@ -1,8 +1,8 @@
 {
   "id": "arkhron-climate",
   "title": "Arkhron - Climate",
-  "description": "Clima e exploração para Grim Hollow, com consulta independente ao Calendaria.",
-  "version": "1.9.10",
+  "description": "Consulta de clima do Calendaria e regras climáticas opcionais de Grim Hollow.",
+  "version": "2.0.0",
   "authors": [
     {
       "name": "DM Arkhron"
@@ -15,26 +15,18 @@
   },
   "relationships": {
     "requires": [
-      {"id": "calendaria", "type": "module"}
+      {
+        "id": "calendaria",
+        "type": "module"
+      }
     ]
   },
   "packs": [
     {
       "name": "encontros-macros",
-      "label": "Clima e exploração — Macros",
-      "path": "packs/encontros-macros",
+      "label": "Clima — Macros",
+      "path": "packs/clima-macros",
       "type": "Macro",
-      "system": "dnd5e",
-      "ownership": {
-        "PLAYER": "NONE",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "encontros-tabelas",
-      "label": "Grim Hollow — Tabelas",
-      "path": "packs/encontros-tabelas",
-      "type": "RollTable",
       "system": "dnd5e",
       "ownership": {
         "PLAYER": "NONE",
@@ -47,8 +39,7 @@
       "name": "Arkhron - Climate",
       "sorting": "m",
       "packs": [
-        "encontros-macros",
-        "encontros-tabelas"
+        "encontros-macros"
       ]
     }
   ],
@@ -61,5 +52,5 @@
   ],
   "url": "https://github.com/DMArkhron/Arkhron-Climate",
   "manifest": "https://raw.githubusercontent.com/DMArkhron/Arkhron-Climate/main/module.json",
-  "download": "https://github.com/DMArkhron/Arkhron-Climate/releases/download/v1.9.10/Arkhron-Climate-v1.9.10.zip"
+  "download": "https://github.com/DMArkhron/Arkhron-Climate/releases/download/v2.0.0/Arkhron-Climate-v2.0.0.zip"
 }

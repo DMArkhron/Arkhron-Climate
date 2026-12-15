@@ -1,20 +1,10 @@
-ARKHRON - CLIMATE 1.9.10
-Foundry VTT V13.351+ e V14
-Calendaria é uma dependência obrigatória. Na V13, instale a versão do
-Calendaria compatível com essa geração pelo catálogo do Foundry.
+ARKHRON - CLIMATE 2.0.0
+Foundry VTT V13.351+ e V14. Requer Calendaria.
 
-INSTALAÇÃO MANUAL
-Com o Foundry fechado, substitua a pasta arkhron-climate em Data/modules.
-Abra o mundo como mestre para reorganizar os documentos gerenciados.
+O compêndio Clima — Macros contém Consultar Clima — Calendaria na raiz e
+Consultar Clima com regras climáticas na pasta Grim Hollow.
+As tabelas geradas no mundo para consulta de clima continuam neste módulo.
 
-GRIM HOLLOW
-Na aba Compêndios, abra Arkhron - Climate. As macros de exploração, os
-encontros e as tabelas do cenário ficam nas pastas internas Grim Hollow.
-Cada região usa o mesmo ícone em Desafios Regionais e Pontos de Interesse.
-Consultar Clima abre o painel com condições e sugestões de regras para a mesa.
-
-CALENDARIA
-Consultar Clima — Calendaria fica na raiz do compêndio de macros. Ative o
-Calendaria e configure o clima da zona ativa. A macro mostra a condição atual
-e a temperatura disponível. Escolha se o resultado vai para o grupo ou só
-para o mestre. A consulta é somente leitura.
+Instale Arkhron - Encounter & Enemies para continuar usando as macros e
+tabelas de exploração, encontros, perigos, desafios e pontos de interesse.
+O ID do Climate e os UUIDs das duas macros de clima foram preservados.

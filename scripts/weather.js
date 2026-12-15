@@ -86,7 +86,6 @@ async function install() {
       if (Object.keys(update).length) await existing.update(update);
     }
   }
-  await game.modules.get(ID).api.organizeScenarioDocuments();
 }
 Hooks.once('init',()=>{const module = game.modules.get(ID); module.api = {...module.api,consultWeather:consult,consultCalendaria};});
 Hooks.once('ready',async()=>{if(!game.user.isGM||game.users.activeGM?.id!==game.user.id)return;try{await install();}catch(error){console.error('Arkhron - Climate | Climas',error);ui.notifications.error('Arkhron - Climate: falha ao instalar tabelas climáticas. Consulte o console.');}});

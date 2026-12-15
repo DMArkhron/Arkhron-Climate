@@ -7,7 +7,7 @@ const regions = {
 };
 
 const choice = await foundry.applications.api.DialogV2.wait({
-  window: { title: "Exploração — Arkhron - Climate" },
+  window: { title: "Exploração — Arkhron - Encounter & Enemies" },
   content: "<p>Escolha o risco da região. Uma rolagem por dia de viagem, incluindo a noite.</p>",
   buttons: [
     { action: "hostile", label: "Hostil — d6" },
@@ -18,7 +18,7 @@ const choice = await foundry.applications.api.DialogV2.wait({
 });
 const region = regions[choice];
 if (!region) return;
-const messageMode = await game.modules.get("arkhron-climate").api.chooseVisibility();
+const messageMode = await game.modules.get("arkhron-encounter-enemies").api.chooseVisibility();
 if (!messageMode) return;
 const roll = await new Roll("1d" + region.sides).evaluate();
 const outcome = roll.total <= 2
@@ -29,5 +29,5 @@ const outcome = roll.total <= 2
 await roll.toMessage({
   flavor: "<strong>Exploração — " + region.label + "</strong><br>" + outcome
     + "<br><em>Pontos de interesse podem ser introduzidos a critério do mestre.</em>",
-  speaker: { alias: "Exploração — Arkhron - Climate" }
-}, game.modules.get("arkhron-climate").api.visibilityOptions(messageMode));
+  speaker: { alias: "Exploração — Arkhron - Encounter & Enemies" }
+}, game.modules.get("arkhron-encounter-enemies").api.visibilityOptions(messageMode));

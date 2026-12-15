@@ -1,0 +1,12 @@
+ARKHRON - ENCOUNTER & ENEMIES 1.0.0
+Foundry VTT V13.347+ e V14. Os compêndios do cenário são para D&D5e.
+
+As pastas Grim Hollow contêm exploração diária, encontros por nível,
+desafios regionais e pontos de interesse. O módulo também fornece as regras
+de viagem, perigos e ferimentos. Os ícones regionais são reutilizados nas
+macros e tabelas de ambos os tipos de descoberta.
+
+Instale como módulo separado. Abra o mundo como mestre para atualizar
+macros importadas do Climate cujo comando padrão foi mantido e reaproveitar
+as tabelas e diários criados pelo módulo original. Os links que apontavam
+diretamente para compêndios de encontros do Climate usam um novo namespace.
