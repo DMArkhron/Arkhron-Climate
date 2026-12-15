@@ -1,4 +1,4 @@
-ARKHRON - CLIMATE 1.9.8
+ARKHRON - CLIMATE 1.9.9
 Foundry VTT V13.351+ e V14
 Calendaria é uma dependência obrigatória. Na V13, instale a versão do
 Calendaria compatível com essa geração pelo catálogo do Foundry.
