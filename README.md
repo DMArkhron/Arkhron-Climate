@@ -19,7 +19,7 @@ Use o mesmo fluxo de clima e exploração em campanhas diferentes e escolha quan
 | Requisito | Versão |
 | --- | --- |
 | Foundry VTT | 13.351+ na V13 ou V14 |
-| Arkhron - Climate | 1.9.9 |
+| Arkhron - Climate | 1.9.10 |
 | [Calendaria](https://foundryvtt.com/packages/calendaria) | Obrigatório, em versão compatível com a sua geração do Foundry |
 
 ## 📦 Instalação
@@ -35,7 +35,7 @@ https://raw.githubusercontent.com/DMArkhron/Arkhron-Climate/main/module.json
 
 ### Instalação manual
 
-1. Baixe o [ZIP da versão 1.9.9](https://github.com/DMArkhron/Arkhron-Climate/releases/download/v1.9.9/Arkhron-Climate-v1.9.9.zip).
+1. Baixe o [ZIP da versão 1.9.10](https://github.com/DMArkhron/Arkhron-Climate/releases/download/v1.9.10/Arkhron-Climate-v1.9.10.zip).
 2. Com o Foundry fechado, extraia o conteúdo para `Data/modules/arkhron-climate`.
 3. Confira se o manifesto está em `Data/modules/arkhron-climate/module.json`.
 4. Abra o Foundry e ative o módulo no mundo.
@@ -47,6 +47,8 @@ https://raw.githubusercontent.com/DMArkhron/Arkhron-Climate/main/module.json
 - Explore **Compêndios → Arkhron - Climate → Grim Hollow** para acessar as tabelas e macros do cenário. A macro **Consultar Clima — Calendaria** fica na raiz do compêndio de macros.
 
 Instale e habilite o Calendaria antes de usar o módulo. O compêndio de encontros declara D&D5e; o módulo usa conteúdo neutro em relação ao cenário. Para desenvolver, clone a `main` em `Data/modules/arkhron-climate` em um perfil de teste. A release contém o ZIP de distribuição.
+
+Os ícones de cada região são compartilhados entre Desafios Regionais e Pontos de Interesse. Exploração Diária tem um ícone próprio.
 
 ## 🔄 Atualizações
 

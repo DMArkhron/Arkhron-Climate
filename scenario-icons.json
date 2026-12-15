@@ -1,0 +1,35 @@
+{
+  "encontros-macros": {
+    "25230552b90a3bb8": "modules/arkhron-climate/assets/icons/ostoya.webp",
+    "25c7bce9f01804f0": "modules/arkhron-climate/assets/icons/burach.webp",
+    "3869288dd1fdc51f": "modules/arkhron-climate/assets/icons/burach.webp",
+    "3998c4bd51b11f98": "modules/arkhron-climate/assets/icons/charneault.webp",
+    "4e65ae64984cfff9": "modules/arkhron-climate/assets/icons/ostoya.webp",
+    "8207494c1c1dbf07": "modules/arkhron-climate/assets/icons/morencia.webp",
+    "ad0dfcad69edce6c": "modules/arkhron-climate/assets/icons/morencia.webp",
+    "b771aae0fe96ab41": "modules/arkhron-climate/assets/icons/liesech.webp",
+    "c14c9e9cd0370401": "modules/arkhron-climate/assets/icons/castinella.webp",
+    "c3d65120cbbb3784": "modules/arkhron-climate/assets/icons/charneault.webp",
+    "d42beefc64139583": "modules/arkhron-climate/assets/icons/valika.webp",
+    "exploracaoMacro1": "modules/arkhron-climate/assets/icons/exploracao-diaria.webp",
+    "f475b0ae30bf3a9e": "modules/arkhron-climate/assets/icons/liesech.webp",
+    "f65f73b993602388": "modules/arkhron-climate/assets/icons/castinella.webp",
+    "ff0d74e043ee9b44": "modules/arkhron-climate/assets/icons/valika.webp"
+  },
+  "encontros-tabelas": {
+    "04c207f3d88fd685": "modules/arkhron-climate/assets/icons/burach.webp",
+    "120647096d4fbeba": "modules/arkhron-climate/assets/icons/valika.webp",
+    "15d7de1df1c2eaf0": "modules/arkhron-climate/assets/icons/charneault.webp",
+    "1d219d192329fe7b": "modules/arkhron-climate/assets/icons/morencia.webp",
+    "2a7d3817ff6b05c0": "modules/arkhron-climate/assets/icons/ostoya.webp",
+    "3d0fe6f576326ce2": "modules/arkhron-climate/assets/icons/castinella.webp",
+    "5c293d9353a00edb": "modules/arkhron-climate/assets/icons/ostoya.webp",
+    "9e108ce6456521bc": "modules/arkhron-climate/assets/icons/charneault.webp",
+    "b2bf8b7436b7a641": "modules/arkhron-climate/assets/icons/morencia.webp",
+    "b47880c6dc28676a": "modules/arkhron-climate/assets/icons/burach.webp",
+    "cea8736bfac1810a": "modules/arkhron-climate/assets/icons/liesech.webp",
+    "ee4b23bf3920d9e9": "modules/arkhron-climate/assets/icons/castinella.webp",
+    "f2f94cdf443302ff": "modules/arkhron-climate/assets/icons/liesech.webp",
+    "ffe351d9da4f0d7e": "modules/arkhron-climate/assets/icons/valika.webp"
+  }
+}

@@ -24,8 +24,21 @@ Hooks.once('init', () => {
   module.api = {...module.api, chooseVisibility, visibilityOptions, readKey, organizeScenarioDocuments};
 });
 let organizing = Promise.resolve();
+let scenarioIconIndex;
+async function scenarioIcons() {
+  scenarioIconIndex ??= fetch(`modules/${ID}/scenario-icons.json`).then(response => {
+    if (!response.ok) throw new Error('Não foi possível carregar os ícones dos compêndios.');
+    return response.json();
+  }).catch(error => {
+    scenarioIconIndex = undefined;
+    console.warn('Arkhron - Climate | Ícones dos compêndios', error);
+    return {};
+  });
+  return scenarioIconIndex;
+}
 function organizeScenarioDocuments() {
   const organize = async () => {
+    const icons = await scenarioIcons();
     for (const [type, collection, packName] of [
       ['Macro', game.macros, 'encontros-macros'],
       ['RollTable', game.tables, 'encontros-tabelas']
@@ -44,6 +57,11 @@ function organizeScenarioDocuments() {
       for (const doc of docs) {
         const update = {};
         if ((doc.folder?.id ?? doc.folder) !== folder.id) update.folder = folder.id;
+        const source = doc._stats?.compendiumSource ?? doc.flags.core?.sourceId ?? '';
+        if (source.startsWith(prefix) || source.startsWith(oldPrefix)) {
+          const icon = icons[packName]?.[source.split('.').at(-1)];
+          if (icon && (!doc.img || doc.img === 'icons/svg/compass.svg')) update.img = icon;
+        }
         if (type === 'Macro' && (readKey(doc) === 'weather-daily' ||
           doc.command?.trim() === 'await game.modules.get("arkhron-climate").api.consultWeather();') &&
           doc.name !== 'Consultar Clima') update.name = 'Consultar Clima';

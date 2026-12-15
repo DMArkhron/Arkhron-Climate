@@ -1,4 +1,4 @@
-ARKHRON - CLIMATE 1.9.9
+ARKHRON - CLIMATE 1.9.10
 Foundry VTT V13.351+ e V14
 Calendaria é uma dependência obrigatória. Na V13, instale a versão do
 Calendaria compatível com essa geração pelo catálogo do Foundry.
@@ -10,6 +10,7 @@ Abra o mundo como mestre para reorganizar os documentos gerenciados.
 GRIM HOLLOW
 Na aba Compêndios, abra Arkhron - Climate. As macros de exploração, os
 encontros e as tabelas do cenário ficam nas pastas internas Grim Hollow.
+Cada região usa o mesmo ícone em Desafios Regionais e Pontos de Interesse.
 Consultar Clima abre o painel com condições e sugestões de regras para a mesa.
 
 CALENDARIA
