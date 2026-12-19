@@ -1,5 +1,7 @@
 # 🌦️ Arkhron - Climate e Arkhron - Encounter & Enemies — Foundry VTT
 
+[Português (Brasil)](README.md) · [English](README-EN.md) · [Español](README-ES.md) · [Русский](README-RU.md) · [Deutsch](README-DE.md) · [Français](README-FR.md) · [Italiano](README-IT.md)
+
 Dois módulos independentes para consulta de clima e preparação de sessões.
 
 ## ✨ Por que usar?
