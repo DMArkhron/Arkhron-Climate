@@ -15,8 +15,8 @@ Instale o Climate para consultar as condições do Calendaria. Adicione o Encoun
 
 | Módulo | Versão | Foundry VTT | Dependência de módulo |
 | --- | --- | --- | --- |
-| Arkhron - Climate | 2.0.0 | V13.351+ e V14 | [Calendaria](https://foundryvtt.com/packages/calendaria) |
-| Arkhron - Encounter & Enemies | 1.0.0 | V13.347+ e V14 | Nenhuma |
+| Arkhron - Climate | 2.0.1 | 13.341 até V14 | [Calendaria](https://foundryvtt.com/packages/calendaria) (recomendado) |
+| Arkhron - Encounter & Enemies | 1.0.2 | 13.341 até V14 | Nenhuma |
 
 ## 📦 Instalação
 
