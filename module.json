@@ -1,15 +1,16 @@
 {
   "id": "arkhron-climate",
   "title": "Arkhron - Climate",
-  "description": "Consulta de clima do Calendaria e regras clim�ticas opcionais de Grim Hollow.",
-  "version": "2.0.1",
+  "description": "Consulta de clima do Calendaria e regras clim?ticas opcionais de Grim Hollow.",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "DM Arkhron"
     }
   ],
   "compatibility": {
-    "minimum": "13.341",
+    "minimum": "13",
+    "verified": "14",
     "maximum": "14"
   },
   "relationships": {
@@ -51,5 +52,5 @@
   ],
   "url": "https://github.com/DMArkhron/Arkhron-Climate",
   "manifest": "https://raw.githubusercontent.com/DMArkhron/Arkhron-Climate/main/module.json",
-  "download": "https://github.com/DMArkhron/Arkhron-Climate/releases/download/v2.0.1/arkhron-climate-v2.0.1.zip"
+  "download": "https://github.com/DMArkhron/Arkhron-Climate/releases/download/v2.0.2/arkhron-climate-v2.0.2.zip"
 }
