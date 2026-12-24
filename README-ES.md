@@ -25,3 +25,11 @@ https://raw.githubusercontent.com/DMArkhron/Arkhron-Climate/main/module.json
 - [Paquete ZIP](https://github.com/DMArkhron/Arkhron-Climate/releases/download/v2.0.1/arkhron-climate-v2.0.1.zip)
 - [GitHub Releases](https://github.com/DMArkhron/Arkhron-Climate/releases)
 - [Problemas y sugerencias](https://github.com/DMArkhron/Arkhron-Climate/issues)
+
+## Licencia
+
+[Licencia Arkhron de acceso y distribución gratuitos v1.0](LICENSES/Arkhron.es.md)
+
+Se permite el uso en partidas de pago o por encargo. La venta de copias y el cobro por acceder al módulo o sistema requieren autorización. Estos términos se aplican a los materiales originales de DM Arkhron. Se mantienen las licencias de terceros y los términos de las versiones ya distribuidas. En este repositorio, la licencia abarca solo el código original de implementación cuyos derechos pertenecen a DM Arkhron. Quedan excluidos el contenido de juego, los compendios, las fuentes, las marcas y los materiales sujetos a otras licencias.
+
+[Português (Brasil)](LICENSE.md) · [English](LICENSES/Arkhron.en.md) · [Español](LICENSES/Arkhron.es.md) · [Русский](LICENSES/Arkhron.ru.md) · [Deutsch](LICENSES/Arkhron.de.md) · [Français](LICENSES/Arkhron.fr.md) · [Italiano](LICENSES/Arkhron.it.md)
