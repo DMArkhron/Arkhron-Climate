@@ -16,7 +16,7 @@ Consulte as condições do Calendaria, ou escolha o clima manualmente, e envie o
 
 | Módulo | Versão | Foundry VTT | Dependência de módulo |
 | --- | --- | --- | --- |
-| Arkhron - Climate | 2.0.1 | 13.341 até V14 | [Calendaria](https://foundryvtt.com/packages/calendaria) (recomendado) |
+| Arkhron - Climate | 2.0.2 | 13.341 até V14 | [Calendaria](https://foundryvtt.com/packages/calendaria) (recomendado) |
 
 ## 📦 Instalação
 

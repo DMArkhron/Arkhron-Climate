@@ -16,13 +16,13 @@ https://raw.githubusercontent.com/DMArkhron/Arkhron-Climate/main/module.json
 
 ## Kompatibilität
 
-- Veröffentlichte Version **2.0.1**
+- Veröffentlichte Version **2.0.2**
 - Foundry VTT **13.341 bis V14**
 - Empfohlen **calendaria**
 
 ## Links
 
-- [ZIP-Paket](https://github.com/DMArkhron/Arkhron-Climate/releases/download/v2.0.1/arkhron-climate-v2.0.1.zip)
+- [ZIP-Paket](https://github.com/DMArkhron/Arkhron-Climate/releases/download/v2.0.2/arkhron-climate-v2.0.2.zip)
 - [GitHub Releases](https://github.com/DMArkhron/Arkhron-Climate/releases)
 - [Fehler und Vorschläge](https://github.com/DMArkhron/Arkhron-Climate/issues)
 
