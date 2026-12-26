@@ -5,6 +5,5 @@ O compêndio Clima — Macros contém Consultar Clima — Calendaria na raiz e
 Consultar Clima com regras climáticas na pasta Grim Hollow.
 As tabelas geradas no mundo para consulta de clima continuam neste módulo.
 
-Instale Arkhron - Encounter & Enemies para continuar usando as macros e
-tabelas de exploração, encontros, perigos, desafios e pontos de interesse.
+Exploração e encontros: https://github.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies
 O ID do Climate e os UUIDs das duas macros de clima foram preservados.

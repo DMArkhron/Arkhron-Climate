@@ -1,59 +1,46 @@
-# 🌦️ Arkhron - Climate e Arkhron - Encounter & Enemies — Foundry VTT
+# 🌦️ Arkhron - Climate — Foundry VTT
 
 [Português (Brasil)](README.md) · [English](README-EN.md) · [Español](README-ES.md) · [Русский](README-RU.md) · [Deutsch](README-DE.md) · [Français](README-FR.md) · [Italiano](README-IT.md)
 
-Dois módulos independentes para consulta de clima e preparação de sessões.
+Consulta de clima e regras climáticas opcionais para as suas sessões.
 
 ## ✨ Por que usar?
 
-Instale o Climate para consultar as condições do Calendaria. Adicione o Encounter & Enemies se quiser as ferramentas de exploração e os compêndios de Grim Hollow.
+Consulte as condições do Calendaria, ou escolha o clima manualmente, e envie o resultado ao chat.
 
 ## 🎯 Principais recursos
 
 - **Arkhron - Climate** · consulta neutra ao Calendaria, painel de clima de Grim Hollow e tabelas climáticas de referência.
-- **Arkhron - Encounter & Enemies** · exploração diária, perigos, ferimentos, encontros por nível, desafios regionais e pontos de interesse. Os compêndios do cenário são para D&D5e.
 
 ## ⚙️ Compatibilidade
 
 | Módulo | Versão | Foundry VTT | Dependência de módulo |
 | --- | --- | --- | --- |
 | Arkhron - Climate | 2.0.1 | 13.341 até V14 | [Calendaria](https://foundryvtt.com/packages/calendaria) (recomendado) |
-| Arkhron - Encounter & Enemies | 1.0.2 | 13.341 até V14 | Nenhuma |
 
 ## 📦 Instalação
 
-Em **Módulos Adicionais → Instalar Módulo**, cole separadamente a URL de cada manifesto desejado.
-
-**Climate**
+Em **Módulos Adicionais → Instalar Módulo**, cole a URL do manifesto.
 
 ```text
 https://raw.githubusercontent.com/DMArkhron/Arkhron-Climate/main/module.json
 ```
 
-**Encounter & Enemies**
-
-O módulo tem repositório e releases próprios. [Arkhron - Encounter & Enemies](https://github.com/DMArkhron/Arkhron---Encounter-Enemies)
-
-```text
-https://raw.githubusercontent.com/DMArkhron/Arkhron---Encounter-Enemies/main/module.json
-```
-
-Para instalar manualmente, baixe o ZIP de cada módulo em [Releases](https://github.com/DMArkhron/Arkhron-Climate/releases) e extraia a pasta correspondente em `Data/modules`.
+Para instalar manualmente, baixe o ZIP em [Releases](https://github.com/DMArkhron/Arkhron-Climate/releases) e extraia a pasta `arkhron-climate` em `Data/modules`.
 
 ## 🎮 Primeiros passos
 
 - **Climate** · abra **Clima — Macros**. Na raiz está **Consultar Clima — Calendaria**. A variante com regras da campanha fica em **Grim Hollow**.
-- **Encounter & Enemies** · abra seus compêndios e as pastas **Grim Hollow** para sortear exploração, encontros e localidades.
 
 ## 🔄 Atualização e migração
 
-Se já usava o Climate com encontros, instale também o Encounter & Enemies e abra o mundo como mestre. Macros importadas com o comando original são atualizadas no próprio documento. Links diretos para as antigas entradas de compêndio de encontros precisam apontar para `Compendium.arkhron-encounter-enemies`. Os UUIDs das duas macros de clima são preservados.
+Os UUIDs das duas macros de clima são preservados. A exploração e os encontros das versões antigas agora ficam em um módulo separado, o [Arkhron - Encounter & Enemies](https://github.com/DMArkhron/Arkhron-DnD5e-Encounter-Enemies).
 
 ## 🛠️ Desenvolvimento
 
-Para testar o Climate, coloque a árvore deste repositório em `Data/modules/arkhron-climate`. O código do Encounter & Enemies está no [repositório independente](https://github.com/DMArkhron/Arkhron---Encounter-Enemies).
+Para testar o Climate, coloque a árvore deste repositório em `Data/modules/arkhron-climate`.
 
-Nas atualizações do Climate, publique a release com os ZIPs e seus manifestos. Verifique os anexos antes de avançar os manifestos públicos da `main`.
+Nas atualizações do Climate, publique a release com o ZIP e o manifesto. Verifique os anexos antes de avançar o manifesto público da `main`.
 
 ## 🐛 Problemas e sugestões
 
